@@ -1,0 +1,244 @@
+#!/usr/bin/env node
+// Generates README.md, categories/*.md, catalog.json and LICENSE from the
+// Mint free 3D model catalog. Plain Node, no dependencies.
+//
+// Usage: node scripts/build.mjs [--live-only] <catalog.json> <editions.json> [outDir]
+//
+// --live-only: leave out models whose mint.gg page or preview image, and
+// localized hubs whose page, do not answer 200 yet (for example a catalog
+// update that is committed but not deployed). Needs network access.
+
+import { readFileSync, writeFileSync, mkdirSync, rmSync } from "node:fs";
+import { dirname, join, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const here = dirname(fileURLToPath(import.meta.url));
+const args = process.argv.slice(2);
+const liveOnly = args.includes("--live-only");
+const [catalogPath, editionsPath, outArg] = args.filter((a) => !a.startsWith("--"));
+if (!catalogPath || !editionsPath) {
+  console.error("Usage: node scripts/build.mjs <catalog.json> <editions.json> [outDir]");
+  process.exit(1);
+}
+const outDir = resolve(outArg ?? join(here, ".."));
+
+const SITE = "https://mint.gg";
+function imageUrlOf(m) {
+  return m.image.startsWith("http") ? m.image : SITE + m.image;
+}
+const HUB = `${SITE}/free-3d-models`;
+const REF = "?ref=github-free-3d-models";
+const RECENT_COUNT = 24;
+
+const PUBLIC_FIELDS = [
+  "slug", "name", "category", "categoryName", "style", "glbUrl", "glbBytes",
+  "triangles", "meshes", "materials", "textures", "dimensionsMeters",
+  "createdOn", "image", "frontImage", "description",
+];
+
+const LANGUAGE_NAMES = {
+  es: "Español", "pt-BR": "Português (Brasil)", de: "Deutsch", fr: "Français",
+  ja: "日本語", ko: "한국어", it: "Italiano", nl: "Nederlands", pl: "Polski",
+  tr: "Türkçe", id: "Bahasa Indonesia", ru: "Русский",
+};
+
+const sourceCatalog = JSON.parse(readFileSync(catalogPath, "utf8"));
+const sourceEditions = JSON.parse(readFileSync(editionsPath, "utf8"));
+if (!Array.isArray(sourceCatalog) || sourceCatalog.length === 0) throw new Error("catalog is empty");
+
+for (const m of sourceCatalog) {
+  for (const f of ["slug", "name", "category", "categoryName", "glbUrl", "image"]) {
+    if (!m[f]) throw new Error(`model ${m.slug ?? "?"} is missing ${f}`);
+  }
+}
+
+async function isLive(url) {
+  for (let attempt = 0; attempt < 3; attempt++) {
+    try {
+      const res = await fetch(url, { method: "HEAD", redirect: "follow" });
+      if (res.status === 200) return true;
+      if (res.status === 404) return false;
+    } catch {}
+  }
+  return false;
+}
+
+async function filterLive(items, urlsOf) {
+  const keep = [];
+  const dropped = [];
+  for (let i = 0; i < items.length; i += 16) {
+    const batch = items.slice(i, i + 16);
+    const ok = await Promise.all(batch.map(async (x) => (await Promise.all(urlsOf(x).map(isLive))).every(Boolean)));
+    batch.forEach((x, j) => (ok[j] ? keep : dropped).push(x));
+  }
+  return { keep, dropped };
+}
+
+let catalog = sourceCatalog;
+let editions = sourceEditions;
+if (liveOnly) {
+  const models = await filterLive(sourceCatalog, (m) => [`${HUB}/${m.slug}`, imageUrlOf(m)]);
+  const eds = await filterLive(sourceEditions, (e) => [SITE + e.path]);
+  catalog = models.keep;
+  editions = eds.keep;
+  console.log(`--live-only: kept ${catalog.length}/${sourceCatalog.length} models, ${editions.length}/${sourceEditions.length} languages`);
+  if (models.dropped.length) console.log(`  not live yet: ${models.dropped.length} models`);
+  if (eds.dropped.length) console.log(`  not live yet: ${eds.dropped.map((e) => e.code).join(", ")}`);
+  if (catalog.length === 0) throw new Error("no live models; refusing to build an empty catalog");
+}
+
+const modelUrl = (m) => `${HUB}/${m.slug}`;
+const imageUrl = imageUrlOf;
+const categoryUrl = (c) => `${HUB}/category/${c}`;
+const cell = (s) => String(s).replace(/\|/g, "\\|").replace(/\n/g, " ");
+const attr = (s) => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
+const fmtInt = (n) => Number(n).toLocaleString("en-US");
+const fmtSize = (bytes) =>
+  bytes >= 1024 * 1024 ? `${(bytes / (1024 * 1024)).toFixed(1)} MB` : `${Math.max(1, Math.round(bytes / 1024))} KB`;
+const languageName = (code) => {
+  if (LANGUAGE_NAMES[code]) return LANGUAGE_NAMES[code];
+  try { return new Intl.DisplayNames([code], { type: "language" }).of(code) ?? code; } catch { return code; }
+};
+
+// Categories, sorted by display name.
+const categories = new Map();
+for (const m of catalog) {
+  if (!categories.has(m.category)) categories.set(m.category, { slug: m.category, name: m.categoryName, models: [] });
+  categories.get(m.category).models.push(m);
+}
+const categoryList = [...categories.values()].sort((a, b) => a.name.localeCompare(b.name, "en"));
+
+// Recently added: newest createdOn first; within the same date, one model per
+// category in turn so the gallery is not a single category.
+function recentlyAdded() {
+  const byDate = catalog
+    .map((m, i) => ({ m, i }))
+    .sort((a, b) => (b.m.createdOn ?? "").localeCompare(a.m.createdOn ?? "") || a.i - b.i)
+    .map((x) => x.m);
+  const picked = [];
+  const used = new Set();
+  while (picked.length < Math.min(RECENT_COUNT, byDate.length)) {
+    const seen = new Set();
+    let added = false;
+    for (const m of byDate) {
+      if (picked.length >= RECENT_COUNT) break;
+      if (used.has(m.slug) || seen.has(m.category)) continue;
+      // Stay within the newest remaining date before moving to older ones.
+      const newest = byDate.find((x) => !used.has(x.slug))?.createdOn;
+      if (m.createdOn !== newest) continue;
+      picked.push(m); used.add(m.slug); seen.add(m.category); added = true;
+    }
+    if (!added) {
+      const next = byDate.find((x) => !used.has(x.slug));
+      if (!next) break;
+      picked.push(next); used.add(next.slug);
+    }
+  }
+  return picked;
+}
+
+function thumb(m, width = 160) {
+  return `<a href="${attr(modelUrl(m))}"><img src="${attr(imageUrl(m))}" width="${width}" alt="${attr(m.name)} 3D model"></a>`;
+}
+
+function buildReadme() {
+  const total = catalog.length;
+  const triangles = catalog.reduce((s, m) => s + (m.triangles ?? 0), 0);
+  const L = [];
+  L.push("# Free CC0 3D Models (GLB)", "");
+  L.push(
+    `${fmtInt(total)} free 3D models in ${categoryList.length} categories for games, AR, web and 3D printing. ` +
+      `Every model is a GLB file released under CC0 1.0 (public domain), with a preview image and a direct download link, and no account is needed. ` +
+      `The models were made with Mint; browse them with 3D previews at [mint.gg/free-3d-models](${HUB}${REF}).`,
+    "",
+  );
+  L.push("## Browse by category", "");
+  L.push("| Category | Models | On mint.gg |", "| --- | ---: | --- |");
+  for (const c of categoryList) {
+    L.push(`| [${cell(c.name)}](categories/${c.slug}.md) | ${c.models.length} | [${cell(c.name)} 3D models](${categoryUrl(c.slug)}) |`);
+  }
+  L.push(`| **Total** | **${fmtInt(total)}** | [All free 3D models](${HUB}) |`, "");
+  L.push("The full list with sizes and download links is in [catalog.json](catalog.json).", "");
+
+  L.push("## Recently added", "");
+  L.push("<p>");
+  for (const m of recentlyAdded()) L.push(thumb(m));
+  L.push("</p>", "");
+
+  L.push("## Use the models", "");
+  L.push("- **Download:** each category page lists a direct GLB download link for every model. The same links are in `glbUrl` in [catalog.json](catalog.json).");
+  L.push("- **Three.js:** [Load a GLB in Three.js](https://mint.gg/guides/load-glb-in-threejs)");
+  L.push("- **Blender:** [Import a GLB in Blender](https://mint.gg/guides/import-glb-in-blender)");
+  L.push("- **Godot:** [Import a GLB in Godot](https://mint.gg/guides/import-glb-in-godot)", "");
+  L.push(`The ${fmtInt(total)} models have ${fmtInt(triangles)} triangles in total. Sizes and triangle counts per model are in the category pages.`, "");
+
+  if (editions.length) {
+    L.push("## Other languages", "");
+    for (const e of editions) L.push(`- ${languageName(e.code)}: ${SITE}${e.path}`);
+    L.push("");
+  }
+
+  L.push("## License", "");
+  L.push(
+    "The models listed here and the catalog data in this repository are released under " +
+      "[CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/). You can use, change and sell them, " +
+      "in personal or commercial work, without attribution. See [LICENSE](LICENSE). The Mint site code is not included in this repository.",
+    "",
+  );
+
+  L.push("## How these were made", "");
+  L.push(
+    `Each model was made with the Mint Modeler and exported as GLB. ` +
+      `You can make your own at [mint.gg/text-to-3d](${SITE}/text-to-3d).`,
+    "",
+  );
+  L.push("---", "", "This README and the category pages are generated by `scripts/build.mjs` from the catalog. Do not edit them by hand.", "");
+  return L.join("\n");
+}
+
+function buildCategory(c) {
+  const L = [];
+  L.push(`# Free ${c.name} 3D Models (GLB)`, "");
+  L.push(
+    `${c.models.length} free CC0 ${c.name.toLowerCase()} 3D models in GLB format. ` +
+      `Browse them with 3D previews at [mint.gg](${categoryUrl(c.slug)}).`,
+    "",
+  );
+  L.push("| Preview | Model | Triangles | Size | Download |", "| --- | --- | ---: | ---: | --- |");
+  const models = [...c.models].sort((a, b) => a.name.localeCompare(b.name, "en"));
+  for (const m of models) {
+    L.push(
+      `| ${thumb(m, 120)} | [${cell(m.name)}](${modelUrl(m)}) | ${fmtInt(m.triangles)} | ${fmtSize(m.glbBytes)} | [GLB](${m.glbUrl}) |`,
+    );
+  }
+  L.push("", "[Back to all categories](../README.md) · License: [CC0 1.0](../LICENSE)", "");
+  return L.join("\n");
+}
+
+function buildCatalog() {
+  const out = catalog.map((m) => {
+    const o = {};
+    for (const f of PUBLIC_FIELDS) if (m[f] !== undefined) o[f] = m[f];
+    return o;
+  });
+  return JSON.stringify(out, null, 2) + "\n";
+}
+
+function buildLicense() {
+  const legal = readFileSync(join(here, "cc0-legalcode.txt"), "utf8").trimEnd();
+  return (
+    legal +
+    "\n\n----\n\n" +
+    "This dedication covers the catalog data in this repository and the 3D models it lists " +
+    `(the GLB files linked from catalog.json and their preview images). The Mint site code is not included in this repository.\n`
+  );
+}
+
+rmSync(join(outDir, "categories"), { recursive: true, force: true });
+mkdirSync(join(outDir, "categories"), { recursive: true });
+writeFileSync(join(outDir, "README.md"), buildReadme());
+for (const c of categoryList) writeFileSync(join(outDir, "categories", `${c.slug}.md`), buildCategory(c));
+writeFileSync(join(outDir, "catalog.json"), buildCatalog());
+writeFileSync(join(outDir, "LICENSE"), buildLicense());
+
+console.log(`Built ${catalog.length} models, ${categoryList.length} categories, ${editions.length} other languages -> ${outDir}`);

@@ -1,0 +1,18 @@
+# Free Farm animals 3D Models (GLB)
+
+10 free CC0 farm animals 3D models in GLB format. Browse them with 3D previews at [mint.gg](https://mint.gg/free-3d-models/category/farm-animals).
+
+| Preview | Model | Triangles | Size | Download |
+| --- | --- | ---: | ---: | --- |
+| <a href="https://mint.gg/free-3d-models/brown-horse"><img src="https://mint.gg/free-3d-models/brown-horse.webp" width="120" alt="Brown Horse 3D model"></a> | [Brown Horse](https://mint.gg/free-3d-models/brown-horse) | 19,016 | 1.2 MB | [GLB](https://cdn.mint.gg/owned-artifacts/58378a8bfda15ae3e36a03a7eeffad39808b29930b2e80f6ccec8cbb89ec385c) |
+| <a href="https://mint.gg/free-3d-models/bull"><img src="https://mint.gg/free-3d-models/bull.webp" width="120" alt="Bull 3D model"></a> | [Bull](https://mint.gg/free-3d-models/bull) | 19,456 | 1.2 MB | [GLB](https://cdn.mint.gg/owned-artifacts/ecdd219add6a80c23097696a99456c0d2043af651e1fb0893d1a793ae4d44783) |
+| <a href="https://mint.gg/free-3d-models/dairy-cow"><img src="https://mint.gg/free-3d-models/dairy-cow.webp" width="120" alt="Dairy Cow 3D model"></a> | [Dairy Cow](https://mint.gg/free-3d-models/dairy-cow) | 18,850 | 1.3 MB | [GLB](https://cdn.mint.gg/owned-artifacts/158d1a346a5b198c784514fe747f51f8ff7113e7789f402f532a9e32c138ea1c) |
+| <a href="https://mint.gg/free-3d-models/donkey"><img src="https://mint.gg/free-3d-models/donkey.webp" width="120" alt="Donkey 3D model"></a> | [Donkey](https://mint.gg/free-3d-models/donkey) | 18,756 | 1.6 MB | [GLB](https://cdn.mint.gg/owned-artifacts/f1c07847ea89ca7adbde30ee19b91a73801cab1cc8b3624a67fcec8633b4f68a) |
+| <a href="https://mint.gg/free-3d-models/farm-chicken"><img src="https://mint.gg/free-3d-models/farm-chicken.webp" width="120" alt="Farm Chicken 3D model"></a> | [Farm Chicken](https://mint.gg/free-3d-models/farm-chicken) | 19,366 | 1.6 MB | [GLB](https://cdn.mint.gg/owned-artifacts/4b70685d7395397a9a9a4c813f28b95c7a01769929e6bf21a43057bb02ed8004) |
+| <a href="https://mint.gg/free-3d-models/farm-duck"><img src="https://mint.gg/free-3d-models/farm-duck.webp" width="120" alt="Farm Duck 3D model"></a> | [Farm Duck](https://mint.gg/free-3d-models/farm-duck) | 19,130 | 1.3 MB | [GLB](https://cdn.mint.gg/owned-artifacts/a0f9fa81f5fe8ad149866fb52851221883ce840621e2870cce6a5bf97d4e8113) |
+| <a href="https://mint.gg/free-3d-models/farm-goat"><img src="https://mint.gg/free-3d-models/farm-goat.webp" width="120" alt="Farm Goat 3D model"></a> | [Farm Goat](https://mint.gg/free-3d-models/farm-goat) | 19,414 | 1.7 MB | [GLB](https://cdn.mint.gg/owned-artifacts/c124a1f449ed21b5fc6b68fc58a0350d63b7112a6907f2d6d5760516aa53f72b) |
+| <a href="https://mint.gg/free-3d-models/pink-pig"><img src="https://mint.gg/free-3d-models/pink-pig.webp" width="120" alt="Pink Pig 3D model"></a> | [Pink Pig](https://mint.gg/free-3d-models/pink-pig) | 19,840 | 1.4 MB | [GLB](https://cdn.mint.gg/owned-artifacts/0151b3208e9413674e962a1360eca2446083e398bd8ceb4db22abc156a390d07) |
+| <a href="https://mint.gg/free-3d-models/rooster"><img src="https://mint.gg/free-3d-models/rooster.webp" width="120" alt="Rooster 3D model"></a> | [Rooster](https://mint.gg/free-3d-models/rooster) | 19,992 | 1.9 MB | [GLB](https://cdn.mint.gg/owned-artifacts/40a63748a49d63cd43f5d53b03edd575d1dff0f03528a574d22c3a4191f9dff1) |
+| <a href="https://mint.gg/free-3d-models/woolly-sheep"><img src="https://mint.gg/free-3d-models/woolly-sheep.webp" width="120" alt="Woolly Sheep 3D model"></a> | [Woolly Sheep](https://mint.gg/free-3d-models/woolly-sheep) | 19,082 | 1.2 MB | [GLB](https://cdn.mint.gg/owned-artifacts/6e6b7ec3d01e80df27c21538f0cffaa754f6f608d9dfb44135b8b6c2f0812dc3) |
+
+[Back to all categories](../README.md) · License: [CC0 1.0](../LICENSE)

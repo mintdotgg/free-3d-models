@@ -1,0 +1,17 @@
+# Free Sea life 3D Models (GLB)
+
+9 free CC0 sea life 3D models in GLB format. Browse them with 3D previews at [mint.gg](https://mint.gg/free-3d-models/category/sea-life).
+
+| Preview | Model | Triangles | Size | Download |
+| --- | --- | ---: | ---: | --- |
+| <a href="https://mint.gg/free-3d-models/american-lobster"><img src="https://mint.gg/free-3d-models/american-lobster.webp" width="120" alt="American Lobster 3D model"></a> | [American Lobster](https://mint.gg/free-3d-models/american-lobster) | 19,638 | 1.5 MB | [GLB](https://cdn.mint.gg/owned-artifacts/0d8838d138ab0896accdd3674bdf5c0e01d298db8ebc1706187d3e062070e0b9) |
+| <a href="https://mint.gg/free-3d-models/bottlenose-dolphin"><img src="https://mint.gg/free-3d-models/bottlenose-dolphin.webp" width="120" alt="Bottlenose Dolphin 3D model"></a> | [Bottlenose Dolphin](https://mint.gg/free-3d-models/bottlenose-dolphin) | 19,230 | 1.1 MB | [GLB](https://cdn.mint.gg/owned-artifacts/5f2cf59c471160aa724c8d2e88bd2969087883924af028f3107de25f6346f1ad) |
+| <a href="https://mint.gg/free-3d-models/clownfish"><img src="https://mint.gg/free-3d-models/clownfish.webp" width="120" alt="Clownfish 3D model"></a> | [Clownfish](https://mint.gg/free-3d-models/clownfish) | 19,882 | 1.4 MB | [GLB](https://cdn.mint.gg/owned-artifacts/745200cb66bc7c57a5e4afd635ea18243b42ea58080ff1439227b11587cd6bd3) |
+| <a href="https://mint.gg/free-3d-models/common-octopus"><img src="https://mint.gg/free-3d-models/common-octopus.webp" width="120" alt="Common Octopus 3D model"></a> | [Common Octopus](https://mint.gg/free-3d-models/common-octopus) | 19,502 | 2.1 MB | [GLB](https://cdn.mint.gg/owned-artifacts/c32dd7b410fa4393cd129eb50354b54216f562e99e18318ae2a339937acec6cb) |
+| <a href="https://mint.gg/free-3d-models/great-white-shark"><img src="https://mint.gg/free-3d-models/great-white-shark.webp" width="120" alt="Great White Shark 3D model"></a> | [Great White Shark](https://mint.gg/free-3d-models/great-white-shark) | 19,236 | 1.4 MB | [GLB](https://cdn.mint.gg/owned-artifacts/d758be4b2b9c126670d35d775e341c4e79e4feae20cd8351a5f31182b559ca04) |
+| <a href="https://mint.gg/free-3d-models/green-sea-turtle"><img src="https://mint.gg/free-3d-models/green-sea-turtle.webp" width="120" alt="Green Sea Turtle 3D model"></a> | [Green Sea Turtle](https://mint.gg/free-3d-models/green-sea-turtle) | 18,818 | 1.7 MB | [GLB](https://cdn.mint.gg/owned-artifacts/819ee8a2a27bcfcf83a073204f0de468eddfd950e72a7497025720492eb9493a) |
+| <a href="https://mint.gg/free-3d-models/humpback-whale"><img src="https://mint.gg/free-3d-models/humpback-whale.webp" width="120" alt="Humpback Whale 3D model"></a> | [Humpback Whale](https://mint.gg/free-3d-models/humpback-whale) | 19,634 | 1.3 MB | [GLB](https://cdn.mint.gg/owned-artifacts/cf7075788e59a380a253267b0739515cb267203088049cb4d25dbf310a835d24) |
+| <a href="https://mint.gg/free-3d-models/orca"><img src="https://mint.gg/free-3d-models/orca.webp" width="120" alt="Orca 3D model"></a> | [Orca](https://mint.gg/free-3d-models/orca) | 19,732 | 1.3 MB | [GLB](https://cdn.mint.gg/owned-artifacts/e0535cae7a98998bdb607ba41bdd542c0ec679920764a7f4dceb202fd6a736e0) |
+| <a href="https://mint.gg/free-3d-models/red-crab"><img src="https://mint.gg/free-3d-models/red-crab.webp" width="120" alt="Red Crab 3D model"></a> | [Red Crab](https://mint.gg/free-3d-models/red-crab) | 18,912 | 1.6 MB | [GLB](https://cdn.mint.gg/owned-artifacts/af37c8e9f433d93af8438f5be7f8c2628226fa50e2177ff5b7318cd429a013ad) |
+
+[Back to all categories](../README.md) · License: [CC0 1.0](../LICENSE)

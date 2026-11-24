@@ -1,0 +1,15 @@
+# Free Bathroom and household items 3D Models (GLB)
+
+7 free CC0 bathroom and household items 3D models in GLB format. Browse them with 3D previews at [mint.gg](https://mint.gg/free-3d-models/category/bathroom-home).
+
+| Preview | Model | Triangles | Size | Download |
+| --- | --- | ---: | ---: | --- |
+| <a href="https://mint.gg/free-3d-models/chrome-bathroom-faucet"><img src="https://mint.gg/free-3d-models/chrome-bathroom-faucet.webp" width="120" alt="Chrome Bathroom Faucet 3D model"></a> | [Chrome Bathroom Faucet](https://mint.gg/free-3d-models/chrome-bathroom-faucet) | 19,366 | 1.2 MB | [GLB](https://cdn.mint.gg/owned-artifacts/e8b2ba3c44082824be0ddd5494f7a1dc65eb305a131716abf0fbdc1085b18f79) |
+| <a href="https://mint.gg/free-3d-models/clawfoot-bathtub"><img src="https://mint.gg/free-3d-models/clawfoot-bathtub.webp" width="120" alt="Clawfoot Bathtub 3D model"></a> | [Clawfoot Bathtub](https://mint.gg/free-3d-models/clawfoot-bathtub) | 18,442 | 1.3 MB | [GLB](https://cdn.mint.gg/owned-artifacts/d00e60718c8e59e97bd168a501d836d63dc10ce179da0c22d22382de6ec5c5b2) |
+| <a href="https://mint.gg/free-3d-models/modern-freestanding-bathtub"><img src="https://mint.gg/free-3d-models/modern-freestanding-bathtub.webp" width="120" alt="Modern Freestanding Bathtub 3D model"></a> | [Modern Freestanding Bathtub](https://mint.gg/free-3d-models/modern-freestanding-bathtub) | 18,824 | 1.1 MB | [GLB](https://cdn.mint.gg/owned-artifacts/302f97efb09e0cd6852d8c1b64ceb3beb027db0ec27a2624dcdee6df29a763f8) |
+| <a href="https://mint.gg/free-3d-models/pedestal-bathroom-sink"><img src="https://mint.gg/free-3d-models/pedestal-bathroom-sink.webp" width="120" alt="Pedestal Bathroom Sink 3D model"></a> | [Pedestal Bathroom Sink](https://mint.gg/free-3d-models/pedestal-bathroom-sink) | 18,670 | 1.1 MB | [GLB](https://cdn.mint.gg/owned-artifacts/ec7f30804df1d1d91e8660634fefb6406b5a07ba28e62e20b53e7993d099e2ce) |
+| <a href="https://mint.gg/free-3d-models/rain-shower-head"><img src="https://mint.gg/free-3d-models/rain-shower-head.webp" width="120" alt="Rain Shower Head 3D model"></a> | [Rain Shower Head](https://mint.gg/free-3d-models/rain-shower-head) | 19,474 | 1.6 MB | [GLB](https://cdn.mint.gg/owned-artifacts/5462bb7b44ef6f06a01a0097443b880f09ff2d7a630a47f80013c21949f14f6a) |
+| <a href="https://mint.gg/free-3d-models/white-porcelain-toilet"><img src="https://mint.gg/free-3d-models/white-porcelain-toilet.webp" width="120" alt="White Porcelain Toilet 3D model"></a> | [White Porcelain Toilet](https://mint.gg/free-3d-models/white-porcelain-toilet) | 18,878 | 1.1 MB | [GLB](https://cdn.mint.gg/owned-artifacts/056ffb58e30d86aed2e24926770f91b96745c662cf30c6e5a03c1b8ad5021c37) |
+| <a href="https://mint.gg/free-3d-models/wooden-bathroom-vanity"><img src="https://mint.gg/free-3d-models/wooden-bathroom-vanity.webp" width="120" alt="Wooden Bathroom Vanity 3D model"></a> | [Wooden Bathroom Vanity](https://mint.gg/free-3d-models/wooden-bathroom-vanity) | 19,162 | 1.6 MB | [GLB](https://cdn.mint.gg/owned-artifacts/42e8a2c456a47e0a19520e146522a9937aff7b6c9971aef6d8427d0fc8fff960) |
+
+[Back to all categories](../README.md) · License: [CC0 1.0](../LICENSE)
