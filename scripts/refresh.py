@@ -97,7 +97,10 @@ def prepare_originals(feed):
             "categoryName": model["category"], "style": model["style"], "glbUrl": asset,
             **{key: model[key] for key in ("glbBytes", *numbers, "dimensionsMeters", "createdOn")},
             "image": preview_path(model["image"]["url"]),
-            "frontImage": preview_path(model["frontImage"]["url"]),
+            "frontImage": preview_path(
+                model["frontImage"]["url"] if model.get("frontImage")
+                else feed["frontImageUrlTemplate"].replace("{slug}", slug)
+            ),
             "description": model["description"],
         })
     if inventory or not originals:

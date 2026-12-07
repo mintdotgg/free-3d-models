@@ -72,8 +72,10 @@ if (publishedFeed) {
   const bySlug = new Map(originals.map((m) => [m.slug, m]));
   for (const m of sourceCatalog) {
     const published = bySlug.get(m.slug);
+    const publishedFrontImage = published?.frontImage?.url ??
+      publishedFeed.frontImageUrlTemplate?.replace("{slug}", m.slug);
     if (!published || published.url !== modelUrl(m) || published.image.url !== imageUrlOf(m) ||
-        !m.frontImage || published.frontImage?.url !== frontImageUrlOf(m)) {
+        !m.frontImage || publishedFrontImage !== frontImageUrlOf(m)) {
       throw new Error(`model or preview differs from production: ${m.slug}`);
     }
   }
@@ -192,6 +194,19 @@ function buildReadme() {
     "For a different triangle or size budget, filter the [vehicle CSV](https://mint.gg/free-3d-models/category/cars/vehicles.csv) by `triangles` and `glb_bytes`. Each row includes the preview, file URL and dimensions in meters.",
     "",
     "For a close-up scene, browse [realistic car models](https://mint.gg/free-3d-models/style/realistic/cars). Their previews show the triangle count and GLB size for each model.",
+    "",
+  );
+  L.push(
+    "## Compare models in an AI assistant",
+    "",
+    "Try this in Meta AI / Muse or another assistant with web access:",
+    "",
+    "> Read https://mint.gg/free-3d-models/category/cars/vehicles.csv and find two cars under 200,000 bytes each. Give me each car’s triangle count, GLB size in bytes, and a link to its Mint preview.",
+    "",
+    "For recurring searches, the model picker can compare download sizes and triangle counts across categories. It includes eight measured examples for use offline. The skill contains one Markdown file and uses no Mint Credits.",
+    "",
+    "- **Perplexity Computer or Gemini Apps.** Download [SKILL.md](https://github.com/mintdotgg/free-3d-models/releases/download/model-picker-v1/SKILL.md) and upload it as a skill. [Perplexity instructions](https://www.perplexity.ai/hub/academy/how-to-use-computer-skills) · [Gemini instructions](https://support.google.com/gemini/answer/17094296)",
+    "- **Claude.** In Customize → Skills, choose Create skill → Upload a skill and select the [model picker ZIP](https://github.com/mintdotgg/free-3d-models/releases/download/model-picker-v1/mint-model-picker.zip). [Claude instructions](https://support.claude.com/en/articles/12512180-use-skills-in-claude)",
     "",
   );
   L.push("## Browse by category", "");
