@@ -2,6 +2,20 @@
 
 3,903 free 3D models in 38 categories for games, AR, web and 3D printing. Every model is a GLB file released under CC0 1.0 (public domain), with a preview image and a direct download link, and no account is needed. The models were made with Mint; browse them with 3D previews at [mint.gg/free-3d-models](https://mint.gg/free-3d-models?ref=github-free-3d-models).
 
+## Free car models under 200 KB
+
+For a driving prototype, these three CC0 vehicles from Kenney’s Car Kit each fit a 200,000-byte GLB download budget. The preview pages link to the files.
+
+| Model preview | Triangles | GLB bytes |
+| --- | ---: | ---: |
+| [Open Wheel Race Car](https://mint.gg/free-3d-models/open-wheel-race-car) | 1,952 | 179,656 |
+| [Futuristic Track Car](https://mint.gg/free-3d-models/futuristic-track-car) | 2,068 | 185,548 |
+| [Luxury SUV](https://mint.gg/free-3d-models/luxury-suv) | 2,086 | 188,296 |
+
+For a different triangle or size budget, filter the [vehicle CSV](https://mint.gg/free-3d-models/category/cars/vehicles.csv) by `triangles` and `glb_bytes`. Each row includes the preview, file URL and dimensions in meters.
+
+For a close-up scene, browse [realistic car models](https://mint.gg/free-3d-models/style/realistic/cars). Their previews show the triangle count and GLB size for each model.
+
 ## Browse by category
 
 | Category | Models | On mint.gg |
