@@ -27,6 +27,12 @@ For recurring searches, the model picker can compare download sizes and triangle
 - **Perplexity Computer or Gemini Apps.** Download [SKILL.md](https://github.com/mintdotgg/free-3d-models/releases/download/model-picker-v1/SKILL.md) and upload it as a skill. [Perplexity instructions](https://www.perplexity.ai/hub/academy/how-to-use-computer-skills) · [Gemini instructions](https://support.google.com/gemini/answer/17094296)
 - **Claude.** In Customize → Skills, choose Create skill → Upload a skill and select the [model picker ZIP](https://github.com/mintdotgg/free-3d-models/releases/download/model-picker-v1/mint-model-picker.zip). [Claude instructions](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
 
+## Transparent 3D PNG cutouts & iframe embeds
+
+- **Transparent PNGs (1200×1200, CC0):** Browse 1,760+ transparent background 3D renders at [mint.gg/free-3d-models/png](https://mint.gg/free-3d-models/png?ref=github-free-3d-models) by [style](https://mint.gg/free-3d-models/png/style/realistic?ref=github-free-3d-models) or [collection](https://mint.gg/free-3d-models/png/collection/animals?ref=github-free-3d-models).
+- **1-click interactive 3D iframe embeds:** Every model page includes a hosted `<iframe src="https://mint.gg/free-3d-models/embed/<slug>">` snippet for Notion, Webflow, Framer, WordPress, Wix, and docs.
+- **Free browser 3D tools:** View, convert, repair, reduce, and generate custom 3D print files (STL & 3MF) with zero sign-up at [mint.gg/tools](https://mint.gg/tools?ref=github-free-3d-models).
+
 ## Browse by category
 
 | Category | Models | On mint.gg |
