@@ -1,6 +1,6 @@
 # Free CC0 3D Models (GLB, FBX, OBJ, STL & USDZ)
 
-8,529 free 3D models in 38 categories for games, AR, web and 3D printing. Every model is released under CC0 1.0 (public domain) with a preview image and instant direct downloads in **GLB, FBX, OBJ+MTL, STL, and USDZ** on mint.gg — no account needed (this GitHub `catalog.json` snapshot links the primary GLB file). Mint's own models in this catalog are AI-generated: each was made with Mint's AI 3D Modeler and exported as GLB (the three Kenney vehicles featured below are not). Browse the library with 3D previews at [mint.gg/free-3d-models](https://mint.gg/free-3d-models?ref=github-free-3d-models).
+8,529 free 3D models in 38 categories for games, AR, web and 3D printing. Every model is released under CC0 1.0 (public domain) with a preview image and instant direct **GLB** download (plus **FBX, OBJ+MTL, STL, and USDZ** on eligible Mint originals) on mint.gg — no account needed (this GitHub `catalog.json` snapshot links the primary GLB file). Mint's own models in this catalog are AI-generated: each was made with Mint's AI 3D Modeler and exported as GLB (the three Kenney vehicles featured below are not). Browse the library with 3D previews at [mint.gg/free-3d-models](https://mint.gg/free-3d-models?ref=github-free-3d-models).
 
 ## Free car models under 200 KB
 
@@ -35,7 +35,7 @@ For recurring searches, the model picker can compare download sizes and triangle
 
 ## Browse by format, software & topic
 
-Every model page on mint.gg includes direct 1-click downloads in **GLB, FBX, OBJ+MTL, STL, and USDZ** (plus 1-click remix/customize in Mint's AI 3D Modeler):
+Every model page on mint.gg includes a direct **GLB** download, and Mint original model pages also offer direct **FBX, OBJ+MTL, STL, and USDZ** downloads (plus 1-click remix/customize in Mint's AI 3D Modeler):
 
 - **Formats:** [GLB](https://mint.gg/free-glb-models) · [FBX](https://mint.gg/free-fbx-models) · [OBJ](https://mint.gg/free-obj-models) · [STL (3D printing)](https://mint.gg/free-stl-models) · [USDZ (Apple AR)](https://mint.gg/free-usdz-models) · [glTF](https://mint.gg/free-gltf-models) · [3MF](https://mint.gg/free-3mf-models)
 - **3D software & engines:** [Blender](https://mint.gg/free-3d-models-for-blender) · [Unity](https://mint.gg/free-3d-models-for-unity) · [Unreal Engine](https://mint.gg/free-3d-models-for-unreal-engine) · [Godot](https://mint.gg/free-3d-models-for-godot) · [Roblox](https://mint.gg/free-3d-models-for-roblox) · [Three.js](https://mint.gg/free-threejs-3d-models) · [3D Printing](https://mint.gg/free-3d-models-for-3d-printing)
