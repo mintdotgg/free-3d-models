@@ -1,6 +1,6 @@
 # Free CC0 3D Models (GLB)
 
-8,493 free 3D models in 38 categories for games, AR, web and 3D printing. Every model is a GLB file released under CC0 1.0 (public domain), with a preview image and a direct download link, and no account is needed. Mint's own models in this catalog are AI-generated: each was made with Mint's AI 3D Modeler and exported as GLB (the three Kenney vehicles featured below are not). Browse the library with 3D previews at [mint.gg/free-3d-models](https://mint.gg/free-3d-models?ref=github-free-3d-models).
+8,529 free 3D models in 38 categories for games, AR, web and 3D printing. Every model is a GLB file released under CC0 1.0 (public domain), with a preview image and a direct download link, and no account is needed. Mint's own models in this catalog are AI-generated: each was made with Mint's AI 3D Modeler and exported as GLB (the three Kenney vehicles featured below are not). Browse the library with 3D previews at [mint.gg/free-3d-models](https://mint.gg/free-3d-models?ref=github-free-3d-models).
 
 ## Free car models under 200 KB
 
@@ -44,10 +44,10 @@ For recurring searches, the model picker can compare download sizes and triangle
 | [Buildings and architecture](categories/buildings.md) | 983 | [Buildings and architecture 3D models](https://mint.gg/free-3d-models/category/buildings) |
 | [Camping and survival gear](categories/camping.md) | 49 | [Camping and survival gear 3D models](https://mint.gg/free-3d-models/category/camping) |
 | [Cars and road vehicles](categories/cars.md) | 646 | [Cars and road vehicles 3D models](https://mint.gg/free-3d-models/category/cars) |
-| [Christmas and winter holiday](categories/christmas.md) | 156 | [Christmas and winter holiday 3D models](https://mint.gg/free-3d-models/category/christmas) |
+| [Christmas and winter holiday](categories/christmas.md) | 165 | [Christmas and winter holiday 3D models](https://mint.gg/free-3d-models/category/christmas) |
 | [Clothing, shoes and accessories](categories/clothing.md) | 258 | [Clothing, shoes and accessories 3D models](https://mint.gg/free-3d-models/category/clothing) |
 | [Construction and industrial](categories/construction.md) | 93 | [Construction and industrial 3D models](https://mint.gg/free-3d-models/category/construction) |
-| [Dinosaurs and prehistoric animals](categories/dinosaurs.md) | 171 | [Dinosaurs and prehistoric animals 3D models](https://mint.gg/free-3d-models/category/dinosaurs) |
+| [Dinosaurs and prehistoric animals](categories/dinosaurs.md) | 191 | [Dinosaurs and prehistoric animals 3D models](https://mint.gg/free-3d-models/category/dinosaurs) |
 | [Electronics and gadgets](categories/electronics.md) | 123 | [Electronics and gadgets 3D models](https://mint.gg/free-3d-models/category/electronics) |
 | [Farm animals](categories/farm-animals.md) | 122 | [Farm animals 3D models](https://mint.gg/free-3d-models/category/farm-animals) |
 | [Food and drinks](categories/food.md) | 136 | [Food and drinks 3D models](https://mint.gg/free-3d-models/category/food) |
@@ -69,45 +69,45 @@ For recurring searches, the model picker can compare download sizes and triangle
 | [Sea life](categories/sea-life.md) | 172 | [Sea life 3D models](https://mint.gg/free-3d-models/category/sea-life) |
 | [Seasonal and celebration props](categories/halloween-seasonal.md) | 93 | [Seasonal and celebration props 3D models](https://mint.gg/free-3d-models/category/halloween-seasonal) |
 | [Space and astronomy](categories/space.md) | 91 | [Space and astronomy 3D models](https://mint.gg/free-3d-models/category/space) |
-| [Sports equipment](categories/sports.md) | 275 | [Sports equipment 3D models](https://mint.gg/free-3d-models/category/sports) |
+| [Sports equipment](categories/sports.md) | 282 | [Sports equipment 3D models](https://mint.gg/free-3d-models/category/sports) |
 | [Street and city props](categories/street-props.md) | 111 | [Street and city props 3D models](https://mint.gg/free-3d-models/category/street-props) |
 | [Toys and games](categories/toys.md) | 118 | [Toys and games 3D models](https://mint.gg/free-3d-models/category/toys) |
 | [Trains and public transport](categories/trains-transit.md) | 96 | [Trains and public transport 3D models](https://mint.gg/free-3d-models/category/trains-transit) |
 | [Trees](categories/trees.md) | 165 | [Trees 3D models](https://mint.gg/free-3d-models/category/trees) |
 | [Wild animals](categories/wild-animals.md) | 389 | [Wild animals 3D models](https://mint.gg/free-3d-models/category/wild-animals) |
-| **Total** | **8,493** | [All free 3D models](https://mint.gg/free-3d-models) |
+| **Total** | **8,529** | [All free 3D models](https://mint.gg/free-3d-models) |
 
 [View this snapshot](catalog.json) or [download the latest JSON catalog](https://raw.githubusercontent.com/mintdotgg/free-3d-models/main/catalog.json). Each record includes the model page (`url`), direct GLB download (`glbUrl`) and full preview URLs (`imageUrl` and `frontImageUrl`). The original `image` and `frontImage` paths resolve against `https://mint.gg`.
 
-The [live Mint catalog](https://mint.gg/free-3d-models/catalog.json) also includes credited third-party models and localized editions. This snapshot covers Mint originals available as of 2026-12-07.
+The [live Mint catalog](https://mint.gg/free-3d-models/catalog.json) also includes credited third-party models and localized editions. This snapshot covers Mint originals available as of 2026-12-09.
 
 ## Recently added
 
 <p>
 <a href="https://mint.gg/free-3d-models/alcatraz-prison"><img src="https://mint.gg/free-3d-models/alcatraz-prison.webp" width="160" alt="Alcatraz Prison 3D model"></a>
 <a href="https://mint.gg/free-3d-models/accordion-player"><img src="https://mint.gg/free-3d-models/accordion-player.webp" width="160" alt="Accordion Player 3D model"></a>
+<a href="https://mint.gg/free-3d-models/christmas-cat"><img src="https://mint.gg/free-3d-models/christmas-cat.webp" width="160" alt="Christmas Cat 3D model"></a>
+<a href="https://mint.gg/free-3d-models/allosaurus-skeleton"><img src="https://mint.gg/free-3d-models/allosaurus-skeleton.webp" width="160" alt="Allosaurus Skeleton 3D model"></a>
+<a href="https://mint.gg/free-3d-models/bobsled"><img src="https://mint.gg/free-3d-models/bobsled.webp" width="160" alt="Bobsled 3D model"></a>
 <a href="https://mint.gg/free-3d-models/alcazar-of-segovia"><img src="https://mint.gg/free-3d-models/alcazar-of-segovia.webp" width="160" alt="Alcazar of Segovia 3D model"></a>
 <a href="https://mint.gg/free-3d-models/afghan-man-in-perahan-tunban"><img src="https://mint.gg/free-3d-models/afghan-man-in-perahan-tunban.webp" width="160" alt="Afghan Man in Perahan Tunban 3D model"></a>
+<a href="https://mint.gg/free-3d-models/christmas-dog"><img src="https://mint.gg/free-3d-models/christmas-dog.webp" width="160" alt="Christmas Dog 3D model"></a>
+<a href="https://mint.gg/free-3d-models/ankylosaurus-skeleton"><img src="https://mint.gg/free-3d-models/ankylosaurus-skeleton.webp" width="160" alt="Ankylosaurus Skeleton 3D model"></a>
+<a href="https://mint.gg/free-3d-models/bow-and-arrow"><img src="https://mint.gg/free-3d-models/bow-and-arrow.webp" width="160" alt="Bow and Arrow 3D model"></a>
 <a href="https://mint.gg/free-3d-models/alhambra-palace"><img src="https://mint.gg/free-3d-models/alhambra-palace.webp" width="160" alt="Alhambra Palace 3D model"></a>
 <a href="https://mint.gg/free-3d-models/ancient-egyptian-soldier"><img src="https://mint.gg/free-3d-models/ancient-egyptian-soldier.webp" width="160" alt="Ancient Egyptian Soldier 3D model"></a>
+<a href="https://mint.gg/free-3d-models/christmas-gnome"><img src="https://mint.gg/free-3d-models/christmas-gnome.webp" width="160" alt="Christmas Gnome 3D model"></a>
+<a href="https://mint.gg/free-3d-models/archaeopteryx-fossil"><img src="https://mint.gg/free-3d-models/archaeopteryx-fossil.webp" width="160" alt="Archaeopteryx Fossil 3D model"></a>
+<a href="https://mint.gg/free-3d-models/fishing-hook"><img src="https://mint.gg/free-3d-models/fishing-hook.webp" width="160" alt="Fishing Hook 3D model"></a>
 <a href="https://mint.gg/free-3d-models/ancient-greek-house"><img src="https://mint.gg/free-3d-models/ancient-greek-house.webp" width="160" alt="Ancient Greek House 3D model"></a>
 <a href="https://mint.gg/free-3d-models/ancient-persian-warrior"><img src="https://mint.gg/free-3d-models/ancient-persian-warrior.webp" width="160" alt="Ancient Persian Warrior 3D model"></a>
+<a href="https://mint.gg/free-3d-models/christmas-tree-branch"><img src="https://mint.gg/free-3d-models/christmas-tree-branch.webp" width="160" alt="Christmas Tree Branch 3D model"></a>
+<a href="https://mint.gg/free-3d-models/brontosaurus-skeleton"><img src="https://mint.gg/free-3d-models/brontosaurus-skeleton.webp" width="160" alt="Brontosaurus Skeleton 3D model"></a>
+<a href="https://mint.gg/free-3d-models/fishing-lure"><img src="https://mint.gg/free-3d-models/fishing-lure.webp" width="160" alt="Fishing Lure 3D model"></a>
 <a href="https://mint.gg/free-3d-models/antique-shop-storefront"><img src="https://mint.gg/free-3d-models/antique-shop-storefront.webp" width="160" alt="Antique Shop Storefront 3D model"></a>
 <a href="https://mint.gg/free-3d-models/angry-woman-head"><img src="https://mint.gg/free-3d-models/angry-woman-head.webp" width="160" alt="Angry Woman Head 3D model"></a>
-<a href="https://mint.gg/free-3d-models/astronomical-observatory-dome"><img src="https://mint.gg/free-3d-models/astronomical-observatory-dome.webp" width="160" alt="Astronomical Observatory Dome 3D model"></a>
-<a href="https://mint.gg/free-3d-models/tree-surgeon-arborist"><img src="https://mint.gg/free-3d-models/tree-surgeon-arborist.webp" width="160" alt="Arborist 3D model"></a>
-<a href="https://mint.gg/free-3d-models/bahay-na-bato-house"><img src="https://mint.gg/free-3d-models/bahay-na-bato-house.webp" width="160" alt="Bahay na Bato House 3D model"></a>
-<a href="https://mint.gg/free-3d-models/asian-boy"><img src="https://mint.gg/free-3d-models/asian-boy.webp" width="160" alt="Asian Boy 3D model"></a>
-<a href="https://mint.gg/free-3d-models/baroque-church"><img src="https://mint.gg/free-3d-models/baroque-church.webp" width="160" alt="Baroque Church 3D model"></a>
-<a href="https://mint.gg/free-3d-models/australian-rules-football-player"><img src="https://mint.gg/free-3d-models/australian-rules-football-player.webp" width="160" alt="Australian Rules Football Player 3D model"></a>
-<a href="https://mint.gg/free-3d-models/bed-and-breakfast-house"><img src="https://mint.gg/free-3d-models/bed-and-breakfast-house.webp" width="160" alt="Bed and Breakfast House 3D model"></a>
-<a href="https://mint.gg/free-3d-models/baby-crawling"><img src="https://mint.gg/free-3d-models/baby-crawling.webp" width="160" alt="Baby Crawling 3D model"></a>
-<a href="https://mint.gg/free-3d-models/belem-tower"><img src="https://mint.gg/free-3d-models/belem-tower.webp" width="160" alt="Belem Tower 3D model"></a>
-<a href="https://mint.gg/free-3d-models/baby-sitting-up"><img src="https://mint.gg/free-3d-models/baby-sitting-up.webp" width="160" alt="Baby Sitting Up 3D model"></a>
-<a href="https://mint.gg/free-3d-models/big-wild-goose-pagoda"><img src="https://mint.gg/free-3d-models/big-wild-goose-pagoda.webp" width="160" alt="Big Wild Goose Pagoda 3D model"></a>
-<a href="https://mint.gg/free-3d-models/bagpiper-character"><img src="https://mint.gg/free-3d-models/bagpiper-character.webp" width="160" alt="Bagpiper Character 3D model"></a>
-<a href="https://mint.gg/free-3d-models/bran-castle"><img src="https://mint.gg/free-3d-models/bran-castle.webp" width="160" alt="Bran Castle 3D model"></a>
-<a href="https://mint.gg/free-3d-models/bald-woman"><img src="https://mint.gg/free-3d-models/bald-woman.webp" width="160" alt="Bald Woman 3D model"></a>
+<a href="https://mint.gg/free-3d-models/flocked-christmas-tree"><img src="https://mint.gg/free-3d-models/flocked-christmas-tree.webp" width="160" alt="Flocked Christmas Tree 3D model"></a>
+<a href="https://mint.gg/free-3d-models/deinosuchus"><img src="https://mint.gg/free-3d-models/deinosuchus.webp" width="160" alt="Deinosuchus 3D model"></a>
 </p>
 
 ## Use the models
@@ -117,7 +117,7 @@ The [live Mint catalog](https://mint.gg/free-3d-models/catalog.json) also includ
 - **Blender:** [Import a GLB in Blender](https://mint.gg/guides/import-glb-in-blender)
 - **Godot:** [Import a GLB in Godot](https://mint.gg/guides/import-glb-in-godot)
 
-The 8,493 models have 164,235,874 triangles in total. Sizes and triangle counts per model are in the category pages.
+The 8,529 models have 164,929,898 triangles in total. Sizes and triangle counts per model are in the category pages.
 
 ## Other languages
 
