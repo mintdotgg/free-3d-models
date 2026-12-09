@@ -1,6 +1,6 @@
-# Free CC0 3D Models (GLB)
+# Free CC0 3D Models (GLB, FBX, OBJ, STL & USDZ)
 
-8,529 free 3D models in 38 categories for games, AR, web and 3D printing. Every model is a GLB file released under CC0 1.0 (public domain), with a preview image and a direct download link, and no account is needed. Mint's own models in this catalog are AI-generated: each was made with Mint's AI 3D Modeler and exported as GLB (the three Kenney vehicles featured below are not). Browse the library with 3D previews at [mint.gg/free-3d-models](https://mint.gg/free-3d-models?ref=github-free-3d-models).
+8,529 free 3D models in 38 categories for games, AR, web and 3D printing. Every model is released under CC0 1.0 (public domain) with a preview image and instant direct downloads in **GLB, FBX, OBJ+MTL, STL, and USDZ** on mint.gg — no account needed (this GitHub `catalog.json` snapshot links the primary GLB file). Mint's own models in this catalog are AI-generated: each was made with Mint's AI 3D Modeler and exported as GLB (the three Kenney vehicles featured below are not). Browse the library with 3D previews at [mint.gg/free-3d-models](https://mint.gg/free-3d-models?ref=github-free-3d-models).
 
 ## Free car models under 200 KB
 
@@ -32,6 +32,14 @@ For recurring searches, the model picker can compare download sizes and triangle
 - **Transparent PNGs (1200×1200, CC0):** Browse 5,999+ transparent background 3D renders (with instant search, backdrop preview, and 1-click Copy PNG) at [mint.gg/free-3d-models/png](https://mint.gg/free-3d-models/png?ref=github-free-3d-models) by [style](https://mint.gg/free-3d-models/png/style/realistic?ref=github-free-3d-models) or [collection](https://mint.gg/free-3d-models/png/collection/animals?ref=github-free-3d-models).
 - **1-click interactive 3D iframe embeds:** Every model page includes a hosted `<iframe src="https://mint.gg/free-3d-models/embed/<slug>">` snippet for Notion, Webflow, Framer, WordPress, Wix, and docs.
 - **Free browser 3D tools:** View, convert, repair, reduce, and generate custom 3D print files (STL & 3MF) with zero sign-up at [mint.gg/tools](https://mint.gg/tools?ref=github-free-3d-models).
+
+## Browse by format, software & topic
+
+Every model page on mint.gg includes direct 1-click downloads in **GLB, FBX, OBJ+MTL, STL, and USDZ** (plus 1-click remix/customize in Mint's AI 3D Modeler):
+
+- **Formats:** [GLB](https://mint.gg/free-glb-models) · [FBX](https://mint.gg/free-fbx-models) · [OBJ](https://mint.gg/free-obj-models) · [STL (3D printing)](https://mint.gg/free-stl-models) · [USDZ (Apple AR)](https://mint.gg/free-usdz-models) · [glTF](https://mint.gg/free-gltf-models) · [3MF](https://mint.gg/free-3mf-models)
+- **3D software & engines:** [Blender](https://mint.gg/free-3d-models-for-blender) · [Unity](https://mint.gg/free-3d-models-for-unity) · [Unreal Engine](https://mint.gg/free-3d-models-for-unreal-engine) · [Godot](https://mint.gg/free-3d-models-for-godot) · [Roblox](https://mint.gg/free-3d-models-for-roblox) · [Three.js](https://mint.gg/free-threejs-3d-models) · [3D Printing](https://mint.gg/free-3d-models-for-3d-printing)
+- **Popular collections:** [Cars & Vehicles](https://mint.gg/free-3d-car-models) · [Characters](https://mint.gg/free-3d-character-models) · [Dinosaurs](https://mint.gg/free-3d-dinosaur-models) · [Animals](https://mint.gg/free-3d-animal-models) · [Buildings](https://mint.gg/free-3d-building-models) · [Furniture](https://mint.gg/free-3d-furniture-models) · [Low-Poly](https://mint.gg/free-low-poly-3d-models) · [Realistic PBR](https://mint.gg/free-realistic-3d-models)
 
 ## Browse by category
 
