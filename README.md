@@ -29,7 +29,7 @@ For recurring searches, the model picker can compare download sizes and triangle
 
 ## Transparent 3D PNG cutouts & iframe embeds
 
-- **Transparent PNGs (1200×1200, CC0):** Browse 1,760+ transparent background 3D renders at [mint.gg/free-3d-models/png](https://mint.gg/free-3d-models/png?ref=github-free-3d-models) by [style](https://mint.gg/free-3d-models/png/style/realistic?ref=github-free-3d-models) or [collection](https://mint.gg/free-3d-models/png/collection/animals?ref=github-free-3d-models).
+- **Transparent PNGs (1200×1200, CC0):** Browse 5,999+ transparent background 3D renders (with instant search, backdrop preview, and 1-click Copy PNG) at [mint.gg/free-3d-models/png](https://mint.gg/free-3d-models/png?ref=github-free-3d-models) by [style](https://mint.gg/free-3d-models/png/style/realistic?ref=github-free-3d-models) or [collection](https://mint.gg/free-3d-models/png/collection/animals?ref=github-free-3d-models).
 - **1-click interactive 3D iframe embeds:** Every model page includes a hosted `<iframe src="https://mint.gg/free-3d-models/embed/<slug>">` snippet for Notion, Webflow, Framer, WordPress, Wix, and docs.
 - **Free browser 3D tools:** View, convert, repair, reduce, and generate custom 3D print files (STL & 3MF) with zero sign-up at [mint.gg/tools](https://mint.gg/tools?ref=github-free-3d-models).
 
