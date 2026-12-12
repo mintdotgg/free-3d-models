@@ -181,6 +181,10 @@ function buildReadme() {
     "",
   );
   L.push(
+    "## Free low-poly city scene for Blender and games",
+    "",
+    "[Download the CC0 street scene and see its nine source models](scenes/city/). The single GLB includes two buildings, a bus, a taxi, a motorcycle and street furniture. Move each object independently.",
+    "",
     "## Free car models under 200 KB",
     "",
     "For a driving prototype, these three CC0 vehicles from Kenney’s Car Kit each fit a 200,000-byte GLB download budget. The preview pages link to the files.",

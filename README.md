@@ -2,6 +2,10 @@
 
 8,529 free 3D models in 38 categories for games, AR, web and 3D printing. Every model is released under CC0 1.0 (public domain) with a preview image and instant direct **GLB** download (plus **FBX, OBJ+MTL, STL, and USDZ** on eligible Mint originals) on mint.gg — no account needed (this GitHub `catalog.json` snapshot links the primary GLB file). Mint's own models in this catalog are AI-generated: each was made with Mint's AI 3D Modeler and exported as GLB (the three Kenney vehicles featured below are not). Browse the library with 3D previews at [mint.gg/free-3d-models](https://mint.gg/free-3d-models?ref=github-free-3d-models).
 
+## Free low-poly city scene for Blender and games
+
+[Download the CC0 street scene and see its nine source models](scenes/city/). The single GLB includes two buildings, a bus, a taxi, a motorcycle and street furniture. Move each object independently.
+
 ## Free car models under 200 KB
 
 For a driving prototype, these three CC0 vehicles from Kenney’s Car Kit each fit a 200,000-byte GLB download budget. The preview pages link to the files.
