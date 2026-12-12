@@ -201,6 +201,10 @@ function buildReadme() {
     "",
   );
   L.push(
+    "## Free 3D print files for a desk organizer",
+    "",
+    "[Download five STL and 3MF parts](printables/desk-organizer/) for a 162 \u00d7 110 mm base with removable trays. Choose a pen cup, a low drawer layout or six small bins.",
+    "",
     "## Free Godot 4 human scale reference",
     "",
     "[Download the Godot project and character GLB](scenes/godot-scale/). Compare your props with a 1.75 m static figure, a meter grid and a reference cube.",
