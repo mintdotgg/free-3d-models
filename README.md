@@ -31,6 +31,12 @@ For recurring searches, the model picker can compare download sizes and triangle
 - **Perplexity Computer or Gemini Apps.** Download [SKILL.md](https://github.com/mintdotgg/free-3d-models/releases/download/model-picker-v1/SKILL.md) and upload it as a skill. [Perplexity instructions](https://www.perplexity.ai/hub/academy/how-to-use-computer-skills) · [Gemini instructions](https://support.google.com/gemini/answer/17094296)
 - **Claude.** In Customize → Skills, choose Create skill → Upload a skill and select the [model picker ZIP](https://github.com/mintdotgg/free-3d-models/releases/download/model-picker-v1/mint-model-picker.zip). [Claude instructions](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
 
+### Make a model you can’t find
+
+The catalog downloads and model picker are free. To generate a new model, [add Mint to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Mint&connectorUrl=https%3A%2F%2Fmcp.mint.gg%2Fmcp) and [open this example](https://claude.ai/new?q=Use%20Mint%20to%20check%20my%20Credits.%20I%20want%20a%20low-poly%20red%20desk%20lamp%20as%20a%20GLB.%20Tell%20me%20the%20cost%20and%20wait%20for%20my%20approval%20before%20generating.). Review and send the prompt, then connect your Mint account when asked. Generation uses Mint Credits.
+
+> Use Mint to check my Credits. I want a low-poly red desk lamp as a GLB. Tell me the cost and wait for my approval before generating.
+
 ## Transparent 3D PNG cutouts & iframe embeds
 
 - **Transparent PNGs (1200×1200, CC0):** Browse 5,999+ transparent background 3D renders (with instant search, backdrop preview, and 1-click Copy PNG) at [mint.gg/free-3d-models/png](https://mint.gg/free-3d-models/png?ref=github-free-3d-models) by [style](https://mint.gg/free-3d-models/png/style/realistic?ref=github-free-3d-models) or [collection](https://mint.gg/free-3d-models/png/collection/animals?ref=github-free-3d-models).
