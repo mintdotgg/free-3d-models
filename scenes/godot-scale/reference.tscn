@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="PackedScene" path="res://human.glb" id="1_human"]
+
+[node name="Human175" type="Node3D"]
+
+[node name="Model" parent="." instance=ExtResource("1_human")]
+position = Vector3(0, 0.87246447, 0)
+scale = Vector3(0.92217661, 0.92217661, 0.92217661)

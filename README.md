@@ -20,6 +20,10 @@ For a different triangle or size budget, filter the [vehicle CSV](https://mint.g
 
 For a close-up scene, browse [realistic car models](https://mint.gg/free-3d-models/style/realistic/cars). Their previews show the triangle count and GLB size for each model.
 
+## Free Godot 4 human scale reference
+
+[Download the Godot project and character GLB](scenes/godot-scale/). Compare your props with a 1.75 m static figure, a meter grid and a reference cube.
+
 ## Compare models in an AI assistant
 
 Try this in Meta AI / Muse or another assistant with web access:

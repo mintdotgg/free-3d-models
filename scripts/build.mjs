@@ -201,6 +201,10 @@ function buildReadme() {
     "",
   );
   L.push(
+    "## Free Godot 4 human scale reference",
+    "",
+    "[Download the Godot project and character GLB](scenes/godot-scale/). Compare your props with a 1.75 m static figure, a meter grid and a reference cube.",
+    "",
     "## Compare models in an AI assistant",
     "",
     "Try this in Meta AI / Muse or another assistant with web access:",
