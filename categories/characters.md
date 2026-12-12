@@ -2,6 +2,8 @@
 
 1550 free CC0 generic characters, robots and creatures 3D models in GLB format. Browse them with 3D previews at [mint.gg](https://mint.gg/free-3d-models/category/characters).
 
+[Compare eight human models side by side](../guides/characters/) with measured dimensions, rig checks and a Blender script for setting height.
+
 | Preview | Model | Triangles | Size | Download |
 | --- | --- | ---: | ---: | --- |
 | <a href="https://mint.gg/free-3d-models/a-pose-male-character"><img src="https://mint.gg/free-3d-models/a-pose-male-character.webp" width="120" alt="A-Pose Male Character 3D model"></a> | [A-Pose Male Character](https://mint.gg/free-3d-models/a-pose-male-character) | 19,554 | 1.4 MB | [GLB](https://cdn.mint.gg/owned-artifacts/2055fa02e0845d7f9103343baff14aa97913f54314dbc3d37681f0aec5581bf1) |
