@@ -8,6 +8,12 @@ Print a shallow base and choose the inserts you need. The base takes up 162 × 1
 
 The image is a render. The parts have been checked in software and have not been physically printed. Choose your own filament colors.
 
+## Check the fit before printing
+
+Download the full-size paper template for [A4](fit-a4.pdf) or [US Letter](fit-letter.pdf). Both show the same organizer. Print one sheet at **100%** or **Actual size**. Measure between the two end marks on the 100 mm bar. If it measures 96 mm, for example, your printer reduced the template to 96%. Turn off automatic page fitting and try again.
+
+Cut around the outside of the base and set the paper where the organizer will sit. Open and close the drawer to check for obstructions. Measure the vertical clearance separately. A drawer with 45 mm of clearance leaves 7.4 mm above the shallow bins. Allow space for anything sticking out of them.
+
 ## Choose your layout
 
 - **Desk set shown above:** Print one base, one long tray, one medium tray and one pen cup. Place the long tray across the front. The other two fit side by side behind it. The extra yellow bin shown outside the base is optional.
