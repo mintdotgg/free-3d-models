@@ -185,6 +185,8 @@ function buildReadme() {
     "",
     "[Download the CC0 street scene and see its nine source models](scenes/city/). The single GLB includes two buildings, a bus, a taxi, a motorcycle and street furniture. Move each object independently.",
     "",
+    "## Free human models and poses\n\n[Compare eight free human GLBs](guides/characters/) by pose, file size, triangle count and height. The guide includes a Blender script to scale a character and place its feet on the floor.",
+    "",
     "## Free car models under 200 KB",
     "",
     "For a driving prototype, these three CC0 vehicles from Kenney’s Car Kit each fit a 200,000-byte GLB download budget. The preview pages link to the files.",
@@ -297,6 +299,7 @@ function buildCategory(c) {
       `Browse them with 3D previews at [mint.gg](${categoryUrl(c.slug)}).`,
     "",
   );
+  if (c.slug === "characters") L.push("[Compare eight human models side by side](../guides/characters/) with measured dimensions, rig checks and a Blender script for setting height.", "");
   L.push("| Preview | Model | Triangles | Size | Download |", "| --- | --- | ---: | ---: | --- |");
   const models = [...c.models].sort((a, b) => a.name.localeCompare(b.name, "en"));
   for (const m of models) {
