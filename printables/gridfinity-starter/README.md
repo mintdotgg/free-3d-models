@@ -26,8 +26,8 @@ Choose one format per part. Dimensions are outside width × depth × height in m
 ## Slice, inspect, and convert
 
 1. Import each part flat on the build plate at 100% scale with no supports required (all baseplate and stacking-lip overhangs are 45°).
-2. Preview dimensions or manifold health in [Mint’s online STL viewer](https://mint.gg/stl-viewer) or [3D print checker](https://mint.gg/3d-print-checker) before slicing.
-3. Need the other format for Bambu Studio, OrcaSlicer, PrusaSlicer or Cura? Convert locally in your browser with [3MF to STL](https://mint.gg/3mf-to-stl) or [STL to 3MF](https://mint.gg/stl-to-3mf) (no upload).
+2. Preview dimensions or manifold health in [Mint’s online STL viewer](https://mint.gg/stl-viewer), [3MF viewer](https://mint.gg/3mf-viewer), or [3D print checker](https://mint.gg/3d-print-checker), and fix open edges with [STL repair](https://mint.gg/stl-repair) before slicing.
+3. Need the other format for Bambu Studio, OrcaSlicer, PrusaSlicer or Cura? Convert locally in your browser with [3MF to STL](https://mint.gg/3mf-to-stl) or [STL to 3MF](https://mint.gg/stl-to-3mf) (no upload), or turn photos into backlit panels and reliefs with the [Lithophane Maker](https://mint.gg/lithophane-maker) and [JPG to STL](https://mint.gg/jpg-to-stl).
 
 ## Customize sizes or split for a drawer
 

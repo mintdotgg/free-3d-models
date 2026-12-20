@@ -238,6 +238,15 @@ function buildReadme() {
     "- **Free browser 3D tools:** View, convert, repair, reduce, and generate custom 3D print files (STL & 3MF) with zero sign-up at [mint.gg/tools](https://mint.gg/tools?ref=github-free-3d-models).",
     "",
   );
+  L.push("## Browse by format, software & topic", "");
+  L.push(
+    `Every model page on mint.gg includes a direct **GLB** download, and Mint original model pages also offer direct **FBX, OBJ+MTL, STL, and USDZ** downloads (plus 1-click remix/customize in Mint's AI 3D Modeler):`,
+    "",
+    `- **Formats:** [GLB](${HUB}/format/glb) · [FBX](${HUB}/format/fbx) · [OBJ](${HUB}/format/obj) · [STL (3D printing)](${HUB}/format/stl) · [USDZ (Apple AR)](${HUB}/format/usdz) · [glTF](${HUB}/format/gltf) · [3MF](${HUB}/format/3mf)`,
+    `- **3D software & engines:** [Blender](${HUB}/for/blender) · [Unity](${HUB}/for/unity) · [Unreal Engine](${HUB}/for/unreal-engine) · [Godot](${HUB}/for/godot) · [Roblox Studio](${HUB}/for/roblox-studio) · [Three.js](${HUB}/for/three-js) · [3D Printing](${HUB}/for/3d-printing)`,
+    `- **Popular collections:** [Cars & Vehicles](${SITE}/free-3d-car-models) · [Characters](${SITE}/free-3d-character-models) · [Dinosaurs](${SITE}/free-3d-dinosaur-models) · [Animals](${SITE}/free-3d-animal-models) · [Buildings](${SITE}/free-3d-building-models) · [Furniture](${SITE}/free-3d-furniture-models) · [Low-Poly](${SITE}/free-low-poly-3d-models) · [Realistic PBR](${SITE}/free-realistic-3d-models)`,
+    "",
+  );
   L.push("## Browse by category", "");
   L.push("| Category | Models | On mint.gg |", "| --- | ---: | --- |");
   for (const c of categoryList) {
@@ -261,11 +270,26 @@ function buildReadme() {
 
   L.push("## Use the models", "");
   L.push("- **Download:** each category page links a named GLB download for every model (`https://mint.gg/free-3d-models/download/<slug>.glb`). In a browser it opens the model page and starts the download; programs can fetch the file directly from `glbUrl` in [catalog.json](catalog.json).");
-  L.push("- **Three.js:** [Load a GLB in Three.js](https://mint.gg/guides/load-glb-in-threejs)");
-  L.push("- **3D Printing:** [Free 3D print files (STL & GLB)](https://mint.gg/free-3d-models/for/3d-printing) \u00b7 [Free STL models](https://mint.gg/free-3d-models/format/stl) \u00b7 [Online STL viewer](https://mint.gg/stl-viewer) \u00b7 [Lithophane maker](https://mint.gg/lithophane-maker)");
-  L.push("- **Blender:** [Free 3D models for Blender](https://mint.gg/free-3d-models/for/blender) \u00b7 [Import a GLB in Blender](https://mint.gg/guides/import-glb-in-blender) \u00b7 [Blender 4.2+ GLB batch inspector script](guides/blender-starter/) \u00b7 [GLB to FBX converter](https://mint.gg/glb-to-fbx)");
-  L.push("- **AI Agents (MCP):** [3D Model Generation MCP Server](https://mint.gg/3d-mcp-server) \u00b7 [Blender MCP vs Mint MCP](https://mint.gg/guides/blender-mcp) (AI generation requires a Mint account + paid Credits; Low builds use up to 2,000 Credits; Credit Packs from $5)");
-  L.push("- **Godot:** [Import a GLB in Godot](https://mint.gg/guides/import-glb-in-godot)", "");
+  L.push(`- **Blender:** [Free 3D models for Blender](${HUB}/for/blender) \u00b7 [Import a GLB in Blender](${SITE}/guides/import-glb-in-blender) \u00b7 [Blender 4.2+ GLB batch inspector script](guides/blender-starter/) \u00b7 [GLB to FBX](${SITE}/glb-to-fbx) \u00b7 [glTF to FBX](${SITE}/gltf-to-fbx)`);
+  L.push(`- **Unity & Unreal:** [Free 3D models for Unity](${HUB}/for/unity) \u00b7 [Free 3D models for Unreal Engine](${HUB}/for/unreal-engine) \u00b7 [Game-ready assets checklist](${SITE}/game-ready-assets) \u00b7 [FBX viewer](${SITE}/fbx-viewer) \u00b7 [Polygon reducer](${SITE}/polygon-reducer)`);
+  L.push(`- **Godot & Three.js:** [Free 3D models for Godot](${HUB}/for/godot) \u00b7 [Import a GLB in Godot](${SITE}/guides/import-glb-in-godot) \u00b7 [Free 3D models for Three.js](${HUB}/for/three-js) \u00b7 [Load a GLB in Three.js](${SITE}/guides/load-glb-in-threejs) \u00b7 [glTF validator](${SITE}/gltf-validator)`);
+  L.push(`- **3D Printing:** [Free 3D print files (STL & GLB)](${HUB}/for/3d-printing) \u00b7 [Free STL models](${HUB}/format/stl) \u00b7 [Online STL viewer](${SITE}/stl-viewer) \u00b7 [3MF viewer](${SITE}/3mf-viewer) \u00b7 [STL repair](${SITE}/stl-repair) \u00b7 [Gridfinity generator](${SITE}/gridfinity-generator) \u00b7 [Lithophane maker](${SITE}/lithophane-maker)`);
+  L.push(`- **AI Agents (MCP):** [3D Model Generation MCP Server](${SITE}/3d-mcp-server) \u00b7 [Blender MCP vs Mint MCP](${SITE}/guides/blender-mcp) (AI generation requires a Mint account + paid Credits; Low builds use up to 2,000 Credits; Credit Packs from $5)`, "");
+  L.push(
+    "### Quick-use free browser tools & hubs",
+    "",
+    "Every browser utility below runs locally on your device with no account and no file upload (AI generation via Mint Chat, REST API, or MCP requires a Mint account and paid Credits).",
+    "",
+    "| Task | Tool / hub | Notes |",
+    "| --- | --- | --- |",
+    `| Download CC0 STL print files | [Free STL 3D Models](${HUB}/format/stl) | GLB on every model page; FBX, OBJ+MTL, STL, and USDZ on eligible Mint originals |`,
+    `| Inspect 3D files & bounds | [3D Viewer](${SITE}/3d-viewer) · [STL Viewer](${SITE}/stl-viewer) · [FBX Viewer](${SITE}/fbx-viewer) · [3MF Viewer](${SITE}/3mf-viewer) | Local dimensions, triangles, and slicer/rig sanity checks |`,
+    `| Validate & optimize GLB/glTF | [glTF Validator](${SITE}/gltf-validator) · [Polygon Reducer](${SITE}/polygon-reducer) | Khronos glTF 2.0 validation and browser triangle reduction |`,
+    `| Repair & convert 3D formats | [3D Model Converter](${SITE}/3d-model-converter) · [STL Repair](${SITE}/stl-repair) · [GLB to FBX](${SITE}/glb-to-fbx) · [glTF to FBX](${SITE}/gltf-to-fbx) · [GLB to OBJ](${SITE}/glb-to-obj) · [GLB to STL](${SITE}/glb-to-stl) · [OBJ to GLB](${SITE}/obj-to-glb) · [STL to 3MF](${SITE}/stl-to-3mf) · [3MF to STL](${SITE}/3mf-to-stl) | Zero-upload format conversion and non-manifold STL edge repair |`,
+    `| Parametric print & voxel makers | [Gridfinity Generator](${SITE}/gridfinity-generator) · [Lithophane Maker](${SITE}/lithophane-maker) · [JPG to STL](${SITE}/jpg-to-stl) · [Voxelizer](${SITE}/voxelizer) | Custom 42 mm bins, backlit lithophanes, photo reliefs, and \`.vox\` / cube meshes |`,
+    `| Compare workflows & AI MCP | [Game-Ready Assets](${SITE}/game-ready-assets) · [3D MCP Server](${SITE}/3d-mcp-server) | Asset checklist (free) + hosted MCP for custom generation (paid Credits) |`,
+    "",
+  );
   L.push(`The ${fmtInt(total)} models have ${fmtInt(triangles)} triangles in total. Sizes and triangle counts per model are in the category pages.`, "");
 
   if (editions.length) {
@@ -287,7 +311,7 @@ function buildReadme() {
   L.push("## How these were made", "");
   L.push(
     "Each of Mint's own models in this catalog was generated by AI with the Mint Modeler and exported as GLB. " +
-    "To generate custom models (Mint account + paid Credits; Low builds use up to 2,000 Credits; non-expiring [Credit Packs from $5](https://mint.gg/packs), no subscription required), use [Image to 3D](https://mint.gg/free-image-to-3d), [Text to 3D](https://mint.gg/free-text-to-3d), or the [AI 3D Model Generator](https://mint.gg/ai-3d-model-generator). To inspect, repair, or convert downloaded files locally in your browser for free (no upload, no account), use the [3D Viewer](https://mint.gg/3d-viewer), [STL Viewer](https://mint.gg/stl-viewer), [GLB to FBX Converter](https://mint.gg/glb-to-fbx), [3D File Converter](https://mint.gg/3d-model-converter), [STL Editor](https://mint.gg/stl-editor), [Gridfinity Generator](https://mint.gg/gridfinity-generator), [Lithophane Maker](https://mint.gg/lithophane-maker), [Free CAD Software](https://mint.gg/free-cad-software), [Thingiverse Alternative](https://mint.gg/thingiverse-alternative), [3D Mockup Generator](https://mint.gg/3d-mockup-generator), [CAD Viewer Online](https://mint.gg/cad-viewer-online), and [PNG to STL Converter](https://mint.gg/png-to-stl). " +
+    "To generate custom models (Mint account + paid Credits; Low builds use up to 2,000 Credits; non-expiring [Credit Packs from $5](https://mint.gg/packs), no subscription required), use [Image to 3D](https://mint.gg/free-image-to-3d), [Text to 3D](https://mint.gg/free-text-to-3d), or the [AI 3D Model Generator](https://mint.gg/ai-3d-model-generator). To inspect, repair, convert, or make custom printable files locally in your browser for free (no upload, no account), use the [3D Viewer](https://mint.gg/3d-viewer), [STL Viewer](https://mint.gg/stl-viewer), [FBX Viewer](https://mint.gg/fbx-viewer), [3MF Viewer](https://mint.gg/3mf-viewer), [STL Repair](https://mint.gg/stl-repair), [Polygon Reducer](https://mint.gg/polygon-reducer), [glTF Validator](https://mint.gg/gltf-validator), [Voxelizer](https://mint.gg/voxelizer), [3D Model Converter](https://mint.gg/3d-model-converter), [GLB to FBX](https://mint.gg/glb-to-fbx), [glTF to FBX](https://mint.gg/gltf-to-fbx), [GLB to OBJ](https://mint.gg/glb-to-obj), [GLB to STL](https://mint.gg/glb-to-stl), [OBJ to GLB](https://mint.gg/obj-to-glb), [STL to 3MF](https://mint.gg/stl-to-3mf), [3MF to STL](https://mint.gg/3mf-to-stl), [JPG to STL](https://mint.gg/jpg-to-stl), [Gridfinity Generator](https://mint.gg/gridfinity-generator), [Lithophane Maker](https://mint.gg/lithophane-maker), [STL Editor](https://mint.gg/stl-editor), [Free CAD Software](https://mint.gg/free-cad-software), [Thingiverse Alternative](https://mint.gg/thingiverse-alternative), [3D Mockup Generator](https://mint.gg/3d-mockup-generator), [CAD Viewer Online](https://mint.gg/cad-viewer-online), and [PNG to STL Converter](https://mint.gg/png-to-stl). " +
     "For a side-by-side comparison of Tripo, Meshy, Rodin, Hunyuan3D, TRELLIS, Sloyd and Mint Modeler (inputs, formats, rigging, pricing and MCP support), see [Best AI 3D model generators (Dec 2026)](https://mint.gg/best-ai-3d-model-generators), [Meshy vs Tripo vs Rodin vs Hunyuan3D](https://mint.gg/compare/meshy-vs-tripo-vs-rodin-vs-hunyuan3d), and the [four-generator ISS GLB measurements](https://mint.gg/compare/mint-vs-meshy-tripo-rodin).",
     "",
   );

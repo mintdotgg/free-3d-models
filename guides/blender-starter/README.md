@@ -58,7 +58,8 @@ blender --background --factory-startup --python-exit-code 1 \
 ## Mint Resources for Blender Workflows
 
 - **[Free 3D Models for Blender](https://mint.gg/free-3d-models/for/blender)** — browse 8,500+ public-domain CC0 assets (`GLB` on every model page; direct `FBX`, `OBJ+MTL`, `STL`, and `USDZ` on eligible Mint originals; free, no account)
-- **Free local browser tools (no upload, no account):** [GLB to FBX Converter](https://mint.gg/glb-to-fbx) & [Online 3D Viewer](https://mint.gg/3d-viewer) — zero-upload browser conversion and multi-format scale/mesh inspection
+- **Free local browser tools (no upload, no account):** [Online 3D Viewer](https://mint.gg/3d-viewer) · [FBX Viewer](https://mint.gg/fbx-viewer) · [glTF Validator](https://mint.gg/gltf-validator) · [Polygon Reducer](https://mint.gg/polygon-reducer) · [GLB to FBX](https://mint.gg/glb-to-fbx) · [glTF to FBX](https://mint.gg/gltf-to-fbx) · [OBJ to GLB](https://mint.gg/obj-to-glb) · [GLB to OBJ](https://mint.gg/glb-to-obj) · [GLB to STL](https://mint.gg/glb-to-stl) — zero-upload browser conversion, validation, and inspection
+- **[Game-Ready Assets Checklist](https://mint.gg/game-ready-assets)** — polycount, scale, PBR, and export checks for Blender, Unity, Unreal Engine, and Godot
 - **[Image to 3D](https://mint.gg/free-image-to-3d)** — generate custom textured PBR GLBs from product photos or concept art (Mint account + paid Credits; Low builds use up to 2,000 Credits; Credit Packs from $5)
 - **[Mint 3D MCP Server](https://mint.gg/3d-mcp-server)** — connect Claude, ChatGPT, Codex, or Cursor over OAuth 2.1 (`https://mcp.mint.gg/mcp`) to generate custom GLBs (Mint account + paid Credits; Low builds use up to 2,000 Credits; Credit Packs from $5)
 - **[Blender MCP vs Mint MCP](https://mint.gg/guides/blender-mcp)** — how local Blender scene scripting pairs with remote Mint MCP asset generation
