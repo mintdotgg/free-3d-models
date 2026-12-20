@@ -1,6 +1,6 @@
 # Free low-poly human character for Godot 4
 
-[Download the Godot project ZIP](https://raw.githubusercontent.com/mintdotgg/free-3d-models/main/scenes/godot-scale/godot-human-scale.zip) or [download just the original character GLB](https://cdn.mint.gg/owned-artifacts/1f3903d1fde8cc424dc3909ea71c156c8953c00944e9fe57ae17e9e2d5307294).
+[Download the Godot project ZIP](https://raw.githubusercontent.com/mintdotgg/free-3d-models/main/scenes/godot-scale/godot-human-scale.zip) or [download just the original character GLB](https://mint.gg/free-3d-models/download/low-poly-human-character.glb?ref=github-free-3d-models).
 
 Use this static T-pose to check the scale of a doorway, a prop or a level. The character stands 1.75 m tall in the included scene. The floor grid has 1 m squares, the yellow ruler has 25 cm ticks, and the cube measures 1 m on each side.
 
