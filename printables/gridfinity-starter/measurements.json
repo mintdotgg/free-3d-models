@@ -1,0 +1,92 @@
+{
+  "spec": "Gridfinity 42mm / 7mm",
+  "zipBytes": 229569,
+  "zipSha256": "213df9d06e66d7d24f35a8c84b4b0965c79a2184e09da42d70d059f84d1516b1",
+  "parts": [
+    {
+      "id": "baseplate-3x2",
+      "label": "3 × 2 baseplate",
+      "summary": "6-unit grid baseplate (fits 180 mm+ beds including Bambu A1 mini and Prusa MINI)",
+      "sizeMm": [
+        126,
+        84,
+        5
+      ],
+      "solids": 1,
+      "triangles": 3244,
+      "volumeCm3": 8.62,
+      "stlBytes": 162284,
+      "stlSha256": "5fbe3b9e90007f9caf7de4fb436db0060ad62affbd29a76264ee016abb800ed0",
+      "threeMfBytes": 29018,
+      "threeMfSha256": "4e49a8188d578c5118875d208a9b109e54fcf7397be4faff3d44625971ec70de"
+    },
+    {
+      "id": "bin-1x1x3u",
+      "label": "1 × 1 × 3U bin",
+      "summary": "Single-compartment shallow parts bin with stacking lip and 6 × 2 mm magnet holes",
+      "sizeMm": [
+        41.5,
+        41.5,
+        25.4
+      ],
+      "solids": 1,
+      "triangles": 1662,
+      "volumeCm3": 14.02,
+      "stlBytes": 83184,
+      "stlSha256": "e4d4599e830954f3b2bf3b7779c6826dc43bab9cc7f3e58c5484d9a198db2275",
+      "threeMfBytes": 15358,
+      "threeMfSha256": "f60cc5800d3c1f979d7c1c1439e317fd649f838b6a3e4a4ead59632c5dff2cfe"
+    },
+    {
+      "id": "bin-1x1x6u",
+      "label": "1 × 1 × 6U tall cup",
+      "summary": "Tall 6U bin for pens, hex keys, tweezers or small calipers",
+      "sizeMm": [
+        41.5,
+        41.5,
+        46.4
+      ],
+      "solids": 1,
+      "triangles": 1662,
+      "volumeCm3": 17.14,
+      "stlBytes": 83184,
+      "stlSha256": "a297d8366d9095256e39142c3db20421c752dc50af7071a7a91f18bdd522c4d7",
+      "threeMfBytes": 15435,
+      "threeMfSha256": "88bee579b4111a88c3a294152ab99ce03773cb4b85b1645ebc1ec8e4dd416fc7"
+    },
+    {
+      "id": "bin-2x1x3u-2col",
+      "label": "2 × 1 × 3U split bin (label lip)",
+      "summary": "Two-compartment shallow tray with 1.2 mm divider and 12 mm back label lip for M2/M3 hardware or SD cards",
+      "sizeMm": [
+        83.5,
+        41.5,
+        25.4
+      ],
+      "solids": 3,
+      "triangles": 2870,
+      "volumeCm3": 34.69,
+      "stlBytes": 143584,
+      "stlSha256": "78c6226f1c88bbd957f4464988d44d5abc881b4593c9fc17912b5ad3d0734fa0",
+      "threeMfBytes": 26230,
+      "threeMfSha256": "37349dbc568eb75ae91f9caea071ad940b515b16767dd041b63588593a435e18"
+    },
+    {
+      "id": "bin-2x1x6u-label",
+      "label": "2 × 1 × 6U utility bin (label lip)",
+      "summary": "Wide 6U bin with back label lip for cables, glue sticks, deburring tools or nozzles",
+      "sizeMm": [
+        83.5,
+        41.5,
+        46.4
+      ],
+      "solids": 2,
+      "triangles": 2858,
+      "volumeCm3": 38.86,
+      "stlBytes": 142984,
+      "stlSha256": "d14d0321ad20cb4bf7c63644646375b047f18657c3d5c0e0c6a5d26114b75034",
+      "threeMfBytes": 26211,
+      "threeMfSha256": "35d02e92ad1c2cf06d4b044ae1efe44adcdfca8b517a4f49b52a96e6951718e5"
+    }
+  ]
+}
