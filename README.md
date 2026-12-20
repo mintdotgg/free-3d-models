@@ -1,6 +1,16 @@
 # Free CC0 3D Models (GLB, FBX, OBJ, STL & USDZ)
 
-8,529 free 3D models in 38 categories for games, AR, web and 3D printing. Every model is released under CC0 1.0 (public domain) with a preview image and instant direct **GLB** download (plus **FBX, OBJ+MTL, STL, and USDZ** on eligible Mint originals) on mint.gg — no account needed (this GitHub `catalog.json` snapshot links the primary GLB file). Mint's own models in this catalog are AI-generated: each was made with Mint's AI 3D Modeler and exported as GLB (the three Kenney vehicles featured below are not). Browse the library with 3D previews at [mint.gg/free-3d-models](https://mint.gg/free-3d-models?ref=github-free-3d-models).
+8,529 free 3D models (9,251 total on mint.gg including 722 external CC0 GLB imports) in 38 categories for games, AR, web and 3D printing. Every model is released under CC0 1.0 (public domain) with a preview image and instant direct **GLB** download (plus **FBX, OBJ+MTL, STL, and USDZ** on eligible Mint originals) on mint.gg — no account needed (this GitHub `catalog.json` snapshot links the primary GLB file). Mint's own models in this catalog are AI-generated: each was made with Mint's AI 3D Modeler and exported as GLB (the three Kenney vehicles featured below are not). Browse [free GLB models](https://mint.gg/free-glb-models), [free CC0 3D models](https://mint.gg/free-cc0-3d-models), or the full library with 3D previews at [mint.gg/free-3d-models](https://mint.gg/free-3d-models?ref=github-free-3d-models).
+
+## Free CC0 3D model libraries compared (Dec 2026)
+
+| Library | Free models | License | Account | Formats |
+| --- | ---: | --- | --- | --- |
+| [Mint](https://mint.gg/free-cc0-3d-models) | 9,251 (8,529 originals + 722 CC0 imports) | CC0 1.0 (commercial, no attribution) | No | GLB (plus FBX, OBJ+MTL, STL, USDZ on eligible Mint originals) |
+| [Sloyd](https://www.sloyd.ai/free-3d-models) | 738 (14 collections) | CC BY 4.0 (commercial, attribution required) | No | GLB, FBX, OBJ, STL |
+| [Poly Haven](https://polyhaven.com/license) / [Kenney](https://kenney.nl/support) | Curated PBR props & game kits | CC0 1.0 (commercial, no attribution) | No | Blend/glTF/FBX/USD (Poly Haven); GLB/FBX/OBJ/DAE/STL (Kenney) |
+
+Counts checked December 20, 2026 on each library's public pages. Mint's catalog entries are static meshes (no skeletal rig).
 
 ## Free low-poly city scene for Blender and games
 

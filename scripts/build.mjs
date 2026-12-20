@@ -178,9 +178,21 @@ function buildReadme() {
   const L = [];
   L.push("# Free CC0 3D Models (GLB)", "");
   L.push(
-    `${fmtInt(total)} free 3D models in ${categoryList.length} categories for games, AR, web and 3D printing. ` +
+    `${fmtInt(total)} free 3D models (9,251 total on mint.gg including 722 external CC0 GLB imports) in ${categoryList.length} categories for games, AR, web and 3D printing. ` +
       `Every model is a GLB file released under CC0 1.0 (public domain), with a preview image and a direct download link, and no account is needed. ` +
-      `Mint's own models in this catalog are AI-generated: each was made with Mint's AI 3D Modeler and exported as GLB (the three Kenney vehicles featured below are not). Browse the library with 3D previews at [mint.gg/free-3d-models](${HUB}${REF}).`,
+      `Mint's own models in this catalog are AI-generated: each was made with Mint's AI 3D Modeler and exported as GLB (the three Kenney vehicles featured below are not). Browse [free GLB models](${SITE}/free-glb-models), [free CC0 3D models](${SITE}/free-cc0-3d-models), or the full library with 3D previews at [mint.gg/free-3d-models](${HUB}${REF}).`,
+    "",
+  );
+  L.push(
+    "## Free CC0 3D model libraries compared (Dec 2026)",
+    "",
+    "| Library | Free models | License | Account | Formats |",
+    "| --- | ---: | --- | --- | --- |",
+    `| [Mint](${SITE}/free-cc0-3d-models) | 9,251 (${fmtInt(total)} originals + 722 CC0 imports) | CC0 1.0 (commercial, no attribution) | No | GLB (plus FBX, OBJ+MTL, STL, USDZ on eligible Mint originals) |`,
+    "| [Sloyd](https://www.sloyd.ai/free-3d-models) | 738 (14 collections) | CC BY 4.0 (commercial, attribution required) | No | GLB, FBX, OBJ, STL |",
+    "| [Poly Haven](https://polyhaven.com/license) / [Kenney](https://kenney.nl/support) | Curated PBR props & game kits | CC0 1.0 (commercial, no attribution) | No | Blend/glTF/FBX/USD (Poly Haven); GLB/FBX/OBJ/DAE/STL (Kenney) |",
+    "",
+    "Counts checked December 20, 2026 on each library's public pages. Mint's catalog entries are static meshes (no skeletal rig).",
     "",
   );
   L.push(
