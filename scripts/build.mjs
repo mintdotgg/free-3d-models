@@ -53,6 +53,9 @@ const sourceEditions = publishedFeed
 if (!Array.isArray(sourceCatalog) || sourceCatalog.length === 0) throw new Error("catalog is empty");
 
 const modelUrl = (m) => `${HUB}/${m.slug}`;
+// Named GLB link: a browser opens the model page (license, formats, preview) and the download starts as <slug>.glb;
+// a program gets a redirect to the file. glbUrl in catalog.json stays the raw file URL.
+const downloadUrl = (m) => `${HUB}/download/${m.slug}.glb${REF}`;
 const frontImageUrlOf = (m) => new URL(m.frontImage, SITE).href;
 const slugs = new Set();
 for (const m of sourceCatalog) {
@@ -253,7 +256,7 @@ function buildReadme() {
   L.push("</p>", "");
 
   L.push("## Use the models", "");
-  L.push("- **Download:** each category page lists a direct GLB download link for every model. The same links are in `glbUrl` in [catalog.json](catalog.json).");
+  L.push("- **Download:** each category page links a named GLB download for every model (`https://mint.gg/free-3d-models/download/<slug>.glb`). In a browser it opens the model page and starts the download; programs can fetch the file directly from `glbUrl` in [catalog.json](catalog.json).");
   L.push("- **Three.js:** [Load a GLB in Three.js](https://mint.gg/guides/load-glb-in-threejs)");
   L.push("- **Blender:** [Import a GLB in Blender](https://mint.gg/guides/import-glb-in-blender)");
   L.push("- **Godot:** [Import a GLB in Godot](https://mint.gg/guides/import-glb-in-godot)", "");
@@ -304,7 +307,7 @@ function buildCategory(c) {
   const models = [...c.models].sort((a, b) => a.name.localeCompare(b.name, "en"));
   for (const m of models) {
     L.push(
-      `| ${thumb(m, 120)} | [${cell(m.name)}](${modelUrl(m)}) | ${fmtInt(m.triangles)} | ${fmtSize(m.glbBytes)} | [GLB](${m.glbUrl}) |`,
+      `| ${thumb(m, 120)} | [${cell(m.name)}](${modelUrl(m)}) | ${fmtInt(m.triangles)} | ${fmtSize(m.glbBytes)} | [GLB](${downloadUrl(m)}) |`,
     );
   }
   L.push("", "[Back to all categories](../README.md) · License: [CC0 1.0](../LICENSE)", "");
