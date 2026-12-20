@@ -29,7 +29,7 @@ blender --background --factory-startup --python-exit-code 1 \
 
 ## Verified CC0 sample GLBs (download & test right now)
 
-Every model below comes directly from Mint's public **CC0 1.0** catalog ([`mintdotgg/free-3d-models`](https://github.com/mintdotgg/free-3d-models)) — **8,500+ free CC0 3D models** with direct `GLB` downloads on every model page (plus direct `FBX`, `OBJ+MTL`, `STL`, and `USDZ` export on eligible Mint originals, with no account required).
+Every model below comes directly from Mint's public **CC0 1.0** catalog ([`mintdotgg/free-3d-models`](https://github.com/mintdotgg/free-3d-models)) — **9,251 free CC0 3D models** (8,529 Mint originals + 722 external CC0 GLB imports) with direct `GLB` downloads on every model page (plus direct `FBX`, `OBJ+MTL`, `STL`, and `USDZ` export on eligible Mint originals, with no account required).
 
 Dimensions in the table reflect catalog glTF Y-up `[width_X, height_Y, depth_Z]` meters; Blender's glTF 2.0 importer converts glTF Y-up to Blender Z-up automatically.
 
@@ -57,7 +57,7 @@ blender --background --factory-startup --python-exit-code 1 \
 
 ## Mint Resources for Blender Workflows
 
-- **[Free 3D Models for Blender](https://mint.gg/free-3d-models/for/blender)** — browse 8,500+ public-domain CC0 assets (`GLB` on every model page; direct `FBX`, `OBJ+MTL`, `STL`, and `USDZ` on eligible Mint originals; free, no account)
+- **[Free 3D Models for Blender](https://mint.gg/free-3d-models/for/blender)** — browse 9,251 public-domain CC0 assets (8,529 Mint originals + 722 external CC0 GLB imports; `GLB` on every model page; direct `FBX`, `OBJ+MTL`, `STL`, and `USDZ` on eligible Mint originals; free, no account)
 - **Free local browser tools (no upload, no account):** [Online 3D Viewer](https://mint.gg/3d-viewer) · [FBX Viewer](https://mint.gg/fbx-viewer) · [glTF Validator](https://mint.gg/gltf-validator) · [Polygon Reducer](https://mint.gg/polygon-reducer) · [GLB to FBX](https://mint.gg/glb-to-fbx) · [glTF to FBX](https://mint.gg/gltf-to-fbx) · [OBJ to GLB](https://mint.gg/obj-to-glb) · [GLB to OBJ](https://mint.gg/glb-to-obj) · [GLB to STL](https://mint.gg/glb-to-stl) — zero-upload browser conversion, validation, and inspection
 - **[Game-Ready Assets Checklist](https://mint.gg/game-ready-assets)** — polycount, scale, PBR, and export checks for Blender, Unity, Unreal Engine, and Godot
 - **[Image to 3D](https://mint.gg/free-image-to-3d)** — generate custom textured PBR GLBs from product photos or concept art (Mint account + paid Credits; Low builds use up to 2,000 Credits; Credit Packs from $5)
