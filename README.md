@@ -142,7 +142,7 @@ The [live Mint catalog](https://mint.gg/free-3d-models/catalog.json) also includ
 
 ## Use the models
 
-- **Download:** each category page lists a direct GLB download link for every model. The same links are in `glbUrl` in [catalog.json](catalog.json).
+- **Download:** each category page links a named GLB download for every model (`https://mint.gg/free-3d-models/download/<slug>.glb`). In a browser it opens the model page and starts the download; programs can fetch the file directly from `glbUrl` in [catalog.json](catalog.json).
 - **Three.js:** [Load a GLB in Three.js](https://mint.gg/guides/load-glb-in-threejs)
 - **Blender:** [Import a GLB in Blender](https://mint.gg/guides/import-glb-in-blender)
 - **Godot:** [Import a GLB in Godot](https://mint.gg/guides/import-glb-in-godot)
