@@ -8,14 +8,14 @@ The table follows the preview from left to right. All eight AI-generated models 
 
 | Model preview | GLB bytes | Triangles | Height (m) | Depth (m) |
 | --- | ---: | ---: | ---: | ---: |
-| [Human Figure T-Pose](https://mint.gg/free-3d-models/human-figure-t-pose) | [1,162,644](https://cdn.mint.gg/owned-artifacts/5b050e3dbff0018b8856ac102ad5a6c544252c21f5eea914da8dfe7a4f063368) | 19,194 | 1.892 | 0.322 |
-| [Low Poly Human Character](https://mint.gg/free-3d-models/low-poly-human-character) | [1,287,312](https://cdn.mint.gg/owned-artifacts/1f3903d1fde8cc424dc3909ea71c156c8953c00944e9fe57ae17e9e2d5307294) | 18,976 | 1.898 | 0.335 |
-| [Realistic Human](https://mint.gg/free-3d-models/realistic-human) | [1,327,104](https://cdn.mint.gg/owned-artifacts/66a66d41a30b6a5bd779dc4ee29fdd227531e837ae01ad8a8e3ba9b9f8fb3c6b) | 19,602 | 1.901 | 0.369 |
-| [Realistic Female Character](https://mint.gg/free-3d-models/realistic-female-character) | [1,510,708](https://cdn.mint.gg/owned-artifacts/66e2c9b3078ec18a6d13e050da17e2ae2d26496ead6a54cd25b0e6bf119a56bc) | 19,404 | 1.904 | 0.335 |
-| [Businesswoman Character](https://mint.gg/free-3d-models/businesswoman-character) | [1,361,328](https://cdn.mint.gg/owned-artifacts/d52d6615009fe29fe71967b71bbe933560bf6237cddb1cb72d70c677aff75ec0) | 19,368 | 1.903 | 0.393 |
-| [Walking Pedestrian Man](https://mint.gg/free-3d-models/walking-pedestrian-man) | [1,459,244](https://cdn.mint.gg/owned-artifacts/2c43441b5f006e9135f6d543a525de9a526974ab46730abe3f29d250473092ed) | 19,204 | 1.902 | 0.856 |
-| [Motorcycle Racer Character](https://mint.gg/free-3d-models/motorcycle-racer-character) | [1,724,052](https://cdn.mint.gg/owned-artifacts/88dc20a9a04a15ceb8e2e92bf687fd55c3b97cdea5813bd3898a4e8149b38961) | 19,086 | 1.907 | 0.381 |
-| [Road Cyclist Character](https://mint.gg/free-3d-models/road-cyclist-character) | [1,281,620](https://cdn.mint.gg/owned-artifacts/d89a5624a6978ee4c681befc0ba0bd09c79b0e52170eb3e985f5da726f3f8c16) | 19,588 | 1.907 | 0.350 |
+| [Human Figure T-Pose](https://mint.gg/free-3d-models/human-figure-t-pose) | [1,162,644](https://mint.gg/free-3d-models/download/human-figure-t-pose.glb?ref=github-free-3d-models) | 19,194 | 1.892 | 0.322 |
+| [Low Poly Human Character](https://mint.gg/free-3d-models/low-poly-human-character) | [1,287,312](https://mint.gg/free-3d-models/download/low-poly-human-character.glb?ref=github-free-3d-models) | 18,976 | 1.898 | 0.335 |
+| [Realistic Human](https://mint.gg/free-3d-models/realistic-human) | [1,327,104](https://mint.gg/free-3d-models/download/realistic-human.glb?ref=github-free-3d-models) | 19,602 | 1.901 | 0.369 |
+| [Realistic Female Character](https://mint.gg/free-3d-models/realistic-female-character) | [1,510,708](https://mint.gg/free-3d-models/download/realistic-female-character.glb?ref=github-free-3d-models) | 19,404 | 1.904 | 0.335 |
+| [Businesswoman Character](https://mint.gg/free-3d-models/businesswoman-character) | [1,361,328](https://mint.gg/free-3d-models/download/businesswoman-character.glb?ref=github-free-3d-models) | 19,368 | 1.903 | 0.393 |
+| [Walking Pedestrian Man](https://mint.gg/free-3d-models/walking-pedestrian-man) | [1,459,244](https://mint.gg/free-3d-models/download/walking-pedestrian-man.glb?ref=github-free-3d-models) | 19,204 | 1.902 | 0.856 |
+| [Motorcycle Racer Character](https://mint.gg/free-3d-models/motorcycle-racer-character) | [1,724,052](https://mint.gg/free-3d-models/download/motorcycle-racer-character.glb?ref=github-free-3d-models) | 19,086 | 1.907 | 0.381 |
+| [Road Cyclist Character](https://mint.gg/free-3d-models/road-cyclist-character) | [1,281,620](https://mint.gg/free-3d-models/download/road-cyclist-character.glb?ref=github-free-3d-models) | 19,588 | 1.907 | 0.350 |
 
 ## Put a figure on the floor at a chosen height
 

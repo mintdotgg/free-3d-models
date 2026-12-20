@@ -14,15 +14,15 @@ The scene uses nine AI-generated Mint models plus a road, pavement, curb and pai
 
 | Model preview | Original GLB | Triangles per copy |
 | --- | ---: | ---: |
-| [Low Poly Apartment Building](https://mint.gg/free-3d-models/low-poly-apartment-building) | [1,563,872 bytes](https://cdn.mint.gg/owned-artifacts/3babd9e2b65cb253eb2206ec450fc21e0ac8e834f39f4bed88f77e75dd6e454f) | 18,720 |
-| [Low Poly City Bus](https://mint.gg/free-3d-models/low-poly-city-bus) | [1,381,228 bytes](https://cdn.mint.gg/owned-artifacts/53d8d0ab7eaeb04fae142733a4a0d8c2973f007055ae2f0535909f7e5ae103b0) | 19,654 |
-| [Low Poly Fire Hydrant](https://mint.gg/free-3d-models/low-poly-fire-hydrant) | [1,176,704 bytes](https://cdn.mint.gg/owned-artifacts/921b561fc3379bd2e826b655b445cde28c251b71d0433842ceb539c0860f7827) | 19,922 |
-| [Low Poly Motorcycle](https://mint.gg/free-3d-models/low-poly-motorcycle) | [1,337,784 bytes](https://cdn.mint.gg/owned-artifacts/7e299d92b16bdce17746c9ee898ba65ceff34d40c41aa4af2191c42c0bcebc3b) | 18,778 |
-| [Low Poly Office Building](https://mint.gg/free-3d-models/low-poly-office-building) | [1,801,124 bytes](https://cdn.mint.gg/owned-artifacts/546d727b733455212cbb12f6b6c93fb0c366804765092700f8cf94223c3c8665) | 19,448 |
-| [Low Poly Street Lamp](https://mint.gg/free-3d-models/low-poly-street-lamp) | [1,240,684 bytes](https://cdn.mint.gg/owned-artifacts/9cab99e482b6ef8c6d4c0ee8cd4ae8ee9f2e5afbcc8e6fbfb48bc21b1f59a8fd) | 19,064 |
-| [Low Poly Taxi](https://mint.gg/free-3d-models/low-poly-taxi) | [1,455,072 bytes](https://cdn.mint.gg/owned-artifacts/df597fbda2a17d6e8bf92124a0635c6476a461cabdd0514e0cdab4e26fc941d2) | 19,086 |
-| [Low Poly Traffic Light](https://mint.gg/free-3d-models/low-poly-traffic-light) | [1,118,600 bytes](https://cdn.mint.gg/owned-artifacts/e33434f550428576235c5dad589a0ab5e4c69a60d1df92fde48a88bf5ea6e3cf) | 18,794 |
-| [Low Poly Tree](https://mint.gg/free-3d-models/low-poly-tree) | [1,122,564 bytes](https://cdn.mint.gg/owned-artifacts/967d18faa5cb1eb1dc57dbc3bedafc9cf44e8894ad9ec370081d32166c2242e5) | 19,240 |
+| [Low Poly Apartment Building](https://mint.gg/free-3d-models/low-poly-apartment-building) | [1,563,872 bytes](https://mint.gg/free-3d-models/download/low-poly-apartment-building.glb?ref=github-free-3d-models) | 18,720 |
+| [Low Poly City Bus](https://mint.gg/free-3d-models/low-poly-city-bus) | [1,381,228 bytes](https://mint.gg/free-3d-models/download/low-poly-city-bus.glb?ref=github-free-3d-models) | 19,654 |
+| [Low Poly Fire Hydrant](https://mint.gg/free-3d-models/low-poly-fire-hydrant) | [1,176,704 bytes](https://mint.gg/free-3d-models/download/low-poly-fire-hydrant.glb?ref=github-free-3d-models) | 19,922 |
+| [Low Poly Motorcycle](https://mint.gg/free-3d-models/low-poly-motorcycle) | [1,337,784 bytes](https://mint.gg/free-3d-models/download/low-poly-motorcycle.glb?ref=github-free-3d-models) | 18,778 |
+| [Low Poly Office Building](https://mint.gg/free-3d-models/low-poly-office-building) | [1,801,124 bytes](https://mint.gg/free-3d-models/download/low-poly-office-building.glb?ref=github-free-3d-models) | 19,448 |
+| [Low Poly Street Lamp](https://mint.gg/free-3d-models/low-poly-street-lamp) | [1,240,684 bytes](https://mint.gg/free-3d-models/download/low-poly-street-lamp.glb?ref=github-free-3d-models) | 19,064 |
+| [Low Poly Taxi](https://mint.gg/free-3d-models/low-poly-taxi) | [1,455,072 bytes](https://mint.gg/free-3d-models/download/low-poly-taxi.glb?ref=github-free-3d-models) | 19,086 |
+| [Low Poly Traffic Light](https://mint.gg/free-3d-models/low-poly-traffic-light) | [1,118,600 bytes](https://mint.gg/free-3d-models/download/low-poly-traffic-light.glb?ref=github-free-3d-models) | 18,794 |
+| [Low Poly Tree](https://mint.gg/free-3d-models/low-poly-tree) | [1,122,564 bytes](https://mint.gg/free-3d-models/download/low-poly-tree.glb?ref=github-free-3d-models) | 19,240 |
 
 ## Rebuild the scene
 
