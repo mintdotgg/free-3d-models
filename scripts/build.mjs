@@ -184,6 +184,12 @@ function buildReadme() {
     "",
   );
   L.push(
+    "## Free animated characters",
+    "",
+    "[![A samurai walks, a girl dances, a robot runs, an android dances the Charleston and a soldier does jumping jacks](https://raw.githubusercontent.com/mintdotgg/free-animated-3d-characters/main/characters.webp)](https://mintdotgg.github.io/free-animated-3d-characters/)",
+    "",
+    "[Five CC0 characters with a skeleton and 20 motions each](https://github.com/mintdotgg/free-animated-3d-characters), as GLB, with a small third-person controller for three.js. [Play them in your browser](https://mintdotgg.github.io/free-animated-3d-characters/).",
+    "",
     "## 2026 Free 3D Model Libraries Compared",
     "",
     "| Library | Catalog & focus | License | Account for downloads | Primary formats |",
