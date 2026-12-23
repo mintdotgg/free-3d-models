@@ -195,7 +195,7 @@ function buildReadme() {
     "",
     "[![A robot arm pushes a grounded plug into a wall outlet and lets go](https://raw.githubusercontent.com/mintdotgg/mint-simulator-objects/main/examples/franka_plug.webp)](https://github.com/mintdotgg/mint-simulator-objects)",
     "",
-    "[33 CC0 objects whose doors, drawers, levers and screws really move](https://github.com/mintdotgg/mint-simulator-objects), among them a fridge, a microwave, a tool cabinet and a door with a working latch. Made for robots in Isaac Sim and MuJoCo (OpenUSD, MJCF and URDF), and as GLB with one node per moving part for games and the web. [Open and close them in your browser](https://mint.gg/made-to-order).",
+    "[33 CC0 objects for robots, 29 of them with doors, drawers, levers or screws that really move](https://github.com/mintdotgg/mint-simulator-objects), among them a fridge, a microwave, a tool cabinet and a door with a working latch. Made for robots in Isaac Sim and MuJoCo (OpenUSD, MJCF and URDF), and as GLB with one node per moving part for games and the web. [Open and close them in your browser](https://mint.gg/made-to-order).",
     "",
     "## 2026 Free 3D Model Libraries Compared",
     "",
