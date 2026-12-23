@@ -2,6 +2,8 @@
 
 89 free CC0 kitchen and tableware 3D models in GLB format. Browse them with 3D previews at [mint.gg](https://mint.gg/free-3d-models/category/kitchen).
 
+Want them all at once? The [interiors pack](https://mint.gg/bundles?ref=github-free-3d-models#pack-interiors) holds 906 models of furniture, kitchens, offices, electronics and food as ZIP files, with a catalog and a script for Blender's asset browser: $19 once, no account. Each model stays free on its own.
+
 | Preview | Model | Triangles | Size | Download |
 | --- | --- | ---: | ---: | --- |
 | <a href="https://mint.gg/free-3d-models/air-fryer"><img src="https://mint.gg/free-3d-models/air-fryer.webp" width="120" alt="Air Fryer 3D model"></a> | [Air Fryer](https://mint.gg/free-3d-models/air-fryer) | 19,902 | 1.1 MB | [GLB](https://mint.gg/free-3d-models/download/air-fryer.glb?ref=github-free-3d-models) |

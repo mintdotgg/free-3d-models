@@ -2,6 +2,8 @@
 
 177 free CC0 fruits and vegetables 3D models in GLB format. Browse them with 3D previews at [mint.gg](https://mint.gg/free-3d-models/category/fruits-vegetables).
 
+Want them all at once? The [interiors pack](https://mint.gg/bundles?ref=github-free-3d-models#pack-interiors) holds 906 models of furniture, kitchens, offices, electronics and food as ZIP files, with a catalog and a script for Blender's asset browser: $19 once, no account. Each model stays free on its own.
+
 | Preview | Model | Triangles | Size | Download |
 | --- | --- | ---: | ---: | --- |
 | <a href="https://mint.gg/free-3d-models/acorn-squash"><img src="https://mint.gg/free-3d-models/acorn-squash.webp" width="120" alt="Acorn Squash 3D model"></a> | [Acorn Squash](https://mint.gg/free-3d-models/acorn-squash) | 18,638 | 1.3 MB | [GLB](https://mint.gg/free-3d-models/download/acorn-squash.glb?ref=github-free-3d-models) |

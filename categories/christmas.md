@@ -2,6 +2,8 @@
 
 165 free CC0 christmas and winter holiday 3D models in GLB format. Browse them with 3D previews at [mint.gg](https://mint.gg/free-3d-models/category/christmas).
 
+Want them all at once? The [holiday pack](https://mint.gg/bundles?ref=github-free-3d-models#pack-holiday) holds 258 models for Christmas and other holidays as ZIP files, with a catalog and a script for Blender's asset browser: $19 once, no account. Each model stays free on its own.
+
 | Preview | Model | Triangles | Size | Download |
 | --- | --- | ---: | ---: | --- |
 | <a href="https://mint.gg/free-3d-models/advent-candle-wreath"><img src="https://mint.gg/free-3d-models/advent-candle-wreath.webp" width="120" alt="Advent Candle Wreath 3D model"></a> | [Advent Candle Wreath](https://mint.gg/free-3d-models/advent-candle-wreath) | 19,020 | 2.3 MB | [GLB](https://mint.gg/free-3d-models/download/advent-candle-wreath.glb?ref=github-free-3d-models) |

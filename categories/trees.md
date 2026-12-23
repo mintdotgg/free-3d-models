@@ -2,6 +2,8 @@
 
 165 free CC0 trees 3D models in GLB format. Browse them with 3D previews at [mint.gg](https://mint.gg/free-3d-models/category/trees).
 
+Want them all at once? The [architecture pack](https://mint.gg/bundles?ref=github-free-3d-models#pack-architecture) holds 1,727 buildings, street props, trees, plants and rocks as ZIP files, with a catalog and a script for Blender's asset browser: $19 once, no account. Each model stays free on its own.
+
 | Preview | Model | Triangles | Size | Download |
 | --- | --- | ---: | ---: | --- |
 | <a href="https://mint.gg/free-3d-models/alder-tree"><img src="https://mint.gg/free-3d-models/alder-tree.webp" width="120" alt="Alder Tree 3D model"></a> | [Alder Tree](https://mint.gg/free-3d-models/alder-tree) | 18,636 | 3.1 MB | [GLB](https://mint.gg/free-3d-models/download/alder-tree.glb?ref=github-free-3d-models) |

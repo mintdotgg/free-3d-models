@@ -2,6 +2,8 @@
 
 258 free CC0 clothing, shoes and accessories 3D models in GLB format. Browse them with 3D previews at [mint.gg](https://mint.gg/free-3d-models/category/clothing).
 
+Want them all at once? The [characters pack](https://mint.gg/bundles?ref=github-free-3d-models#pack-characters) holds 1,807 characters, clothes and accessories as ZIP files, with a catalog and a script for Blender's asset browser: $19 once, no account. Each model stays free on its own.
+
 | Preview | Model | Triangles | Size | Download |
 | --- | --- | ---: | ---: | --- |
 | <a href="https://mint.gg/free-3d-models/african-wooden-mask"><img src="https://mint.gg/free-3d-models/african-wooden-mask.webp" width="120" alt="African Wooden Mask 3D model"></a> | [African Wooden Mask](https://mint.gg/free-3d-models/african-wooden-mask) | 18,940 | 1.5 MB | [GLB](https://mint.gg/free-3d-models/download/african-wooden-mask.glb?ref=github-free-3d-models) |

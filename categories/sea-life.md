@@ -2,6 +2,8 @@
 
 172 free CC0 sea life 3D models in GLB format. Browse them with 3D previews at [mint.gg](https://mint.gg/free-3d-models/category/sea-life).
 
+Want them all at once? The [animals pack](https://mint.gg/bundles?ref=github-free-3d-models#pack-animals) holds 1,168 animals, from pets to dinosaurs as ZIP files, with a catalog and a script for Blender's asset browser: $19 once, no account. Each model stays free on its own.
+
 | Preview | Model | Triangles | Size | Download |
 | --- | --- | ---: | ---: | --- |
 | <a href="https://mint.gg/free-3d-models/abalone-shell"><img src="https://mint.gg/free-3d-models/abalone-shell.webp" width="120" alt="Abalone Shell 3D model"></a> | [Abalone Shell](https://mint.gg/free-3d-models/abalone-shell) | 19,114 | 1.3 MB | [GLB](https://mint.gg/free-3d-models/download/abalone-shell.glb?ref=github-free-3d-models) |

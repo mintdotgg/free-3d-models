@@ -13,6 +13,7 @@
 import { readFileSync, writeFileSync, mkdirSync, rmSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { LIBRARY_DOWNLOAD, packLine } from "./packs.mjs";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const args = process.argv.slice(2);
@@ -206,6 +207,7 @@ function buildReadme() {
     `Mint and Sloyd counts verified December 20, 2026. Competitor rows summarize public license, account, and format policies qualitatively with no third-party totals estimated — check the license on each model page before commercial use. Mint's catalog entries are static meshes (no skeletal rig). Free [CC0 3D models](${SITE}/free-cc0-3d-models) and browser tools require no sign-up; custom AI 3D generation requires a Mint account and paid Credits. Comparing platforms for hosting or downloads? See [Sketchfab alternatives](${SITE}/sketchfab-alternatives) and [Thingiverse alternative](${SITE}/thingiverse-alternative).`,
     "",
   );
+  L.push(...LIBRARY_DOWNLOAD);
   L.push(
     "## Free low-poly city scene for Blender and games",
     "",
@@ -361,6 +363,8 @@ function buildCategory(c) {
       `Browse them with 3D previews at [mint.gg](${categoryUrl(c.slug)}).`,
     "",
   );
+  if (packLine(c.slug)) L.push(packLine(c.slug), "");
+  if (c.slug === "characters") L.push("Five characters come with a skeleton and 20 motions: [free animated characters](https://github.com/mintdotgg/free-animated-3d-characters).", "");
   if (c.slug === "characters") L.push("[Compare eight human models side by side](../guides/characters/) with measured dimensions, rig checks and a Blender script for setting height.", "");
   L.push("| Preview | Model | Triangles | Size | Download |", "| --- | --- | ---: | ---: | --- |");
   const models = [...c.models].sort((a, b) => a.name.localeCompare(b.name, "en"));

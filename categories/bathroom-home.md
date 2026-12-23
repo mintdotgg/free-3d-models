@@ -2,6 +2,8 @@
 
 76 free CC0 bathroom and household items 3D models in GLB format. Browse them with 3D previews at [mint.gg](https://mint.gg/free-3d-models/category/bathroom-home).
 
+Want them all at once? The [interiors pack](https://mint.gg/bundles?ref=github-free-3d-models#pack-interiors) holds 906 models of furniture, kitchens, offices, electronics and food as ZIP files, with a catalog and a script for Blender's asset browser: $19 once, no account. Each model stays free on its own.
+
 | Preview | Model | Triangles | Size | Download |
 | --- | --- | ---: | ---: | --- |
 | <a href="https://mint.gg/free-3d-models/bamboo-bathtub-caddy-tray"><img src="https://mint.gg/free-3d-models/bamboo-bathtub-caddy-tray.webp" width="120" alt="Bamboo Bathtub Tray 3D model"></a> | [Bamboo Bathtub Tray](https://mint.gg/free-3d-models/bamboo-bathtub-caddy-tray) | 19,858 | 1.7 MB | [GLB](https://mint.gg/free-3d-models/download/bamboo-bathtub-caddy-tray.glb?ref=github-free-3d-models) |

@@ -2,6 +2,8 @@
 
 81 free CC0 rocks and nature props 3D models in GLB format. Browse them with 3D previews at [mint.gg](https://mint.gg/free-3d-models/category/rocks-nature).
 
+Want them all at once? The [architecture pack](https://mint.gg/bundles?ref=github-free-3d-models#pack-architecture) holds 1,727 buildings, street props, trees, plants and rocks as ZIP files, with a catalog and a script for Blender's asset browser: $19 once, no account. Each model stays free on its own.
+
 | Preview | Model | Triangles | Size | Download |
 | --- | --- | ---: | ---: | --- |
 | <a href="https://mint.gg/free-3d-models/amethyst-crystal-cluster"><img src="https://mint.gg/free-3d-models/amethyst-crystal-cluster.webp" width="120" alt="Amethyst Crystal Cluster 3D model"></a> | [Amethyst Crystal Cluster](https://mint.gg/free-3d-models/amethyst-crystal-cluster) | 19,944 | 1.5 MB | [GLB](https://mint.gg/free-3d-models/download/amethyst-crystal-cluster.glb?ref=github-free-3d-models) |

@@ -2,6 +2,8 @@
 
 125 free CC0 boats and ships 3D models in GLB format. Browse them with 3D previews at [mint.gg](https://mint.gg/free-3d-models/category/boats).
 
+Want them all at once? The [vehicles pack](https://mint.gg/bundles?ref=github-free-3d-models#pack-vehicles) holds 1,127 cars, aircraft, boats, trains and construction machines as ZIP files, with a catalog and a script for Blender's asset browser: $19 once, no account. Each model stays free on its own.
+
 | Preview | Model | Triangles | Size | Download |
 | --- | --- | ---: | ---: | --- |
 | <a href="https://mint.gg/free-3d-models/aircraft-carrier"><img src="https://mint.gg/free-3d-models/aircraft-carrier.webp" width="120" alt="Aircraft Carrier 3D model"></a> | [Aircraft Carrier](https://mint.gg/free-3d-models/aircraft-carrier) | 18,734 | 1.8 MB | [GLB](https://mint.gg/free-3d-models/download/aircraft-carrier.glb?ref=github-free-3d-models) |

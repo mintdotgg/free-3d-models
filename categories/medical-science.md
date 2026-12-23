@@ -2,6 +2,8 @@
 
 623 free CC0 medical and science lab 3D models in GLB format. Browse them with 3D previews at [mint.gg](https://mint.gg/free-3d-models/category/medical-science).
 
+Want them all at once? The [medical pack](https://mint.gg/bundles?ref=github-free-3d-models#pack-medical) holds 623 medical and science models as ZIP files, with a catalog and a script for Blender's asset browser: $19 once, no account. Each model stays free on its own.
+
 | Preview | Model | Triangles | Size | Download |
 | --- | --- | ---: | ---: | --- |
 | <a href="https://mint.gg/free-3d-models/ac-generator-model"><img src="https://mint.gg/free-3d-models/ac-generator-model.webp" width="120" alt="AC Generator Model 3D model"></a> | [AC Generator Model](https://mint.gg/free-3d-models/ac-generator-model) | 19,710 | 1.8 MB | [GLB](https://mint.gg/free-3d-models/download/ac-generator-model.glb?ref=github-free-3d-models) |

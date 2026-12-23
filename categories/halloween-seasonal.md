@@ -2,6 +2,8 @@
 
 93 free CC0 seasonal and celebration props 3D models in GLB format. Browse them with 3D previews at [mint.gg](https://mint.gg/free-3d-models/category/halloween-seasonal).
 
+Want them all at once? The [holiday pack](https://mint.gg/bundles?ref=github-free-3d-models#pack-holiday) holds 258 models for Christmas and other holidays as ZIP files, with a catalog and a script for Blender's asset browser: $19 once, no account. Each model stays free on its own.
+
 | Preview | Model | Triangles | Size | Download |
 | --- | --- | ---: | ---: | --- |
 | <a href="https://mint.gg/free-3d-models/autumn-leaf"><img src="https://mint.gg/free-3d-models/autumn-leaf.webp" width="120" alt="Autumn Leaf 3D model"></a> | [Autumn Leaf](https://mint.gg/free-3d-models/autumn-leaf) | 19,816 | 1.2 MB | [GLB](https://mint.gg/free-3d-models/download/autumn-leaf.glb?ref=github-free-3d-models) |

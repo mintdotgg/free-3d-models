@@ -2,6 +2,8 @@
 
 646 free CC0 cars and road vehicles 3D models in GLB format. Browse them with 3D previews at [mint.gg](https://mint.gg/free-3d-models/category/cars).
 
+Want them all at once? The [vehicles pack](https://mint.gg/bundles?ref=github-free-3d-models#pack-vehicles) holds 1,127 cars, aircraft, boats, trains and construction machines as ZIP files, with a catalog and a script for Blender's asset browser: $19 once, no account. Each model stays free on its own.
+
 | Preview | Model | Triangles | Size | Download |
 | --- | --- | ---: | ---: | --- |
 | <a href="https://mint.gg/free-3d-models/1920s-boattail-speedster"><img src="https://mint.gg/free-3d-models/1920s-boattail-speedster.webp" width="120" alt="1920s Boattail Speedster 3D model"></a> | [1920s Boattail Speedster](https://mint.gg/free-3d-models/1920s-boattail-speedster) | 19,268 | 2.4 MB | [GLB](https://mint.gg/free-3d-models/download/1920s-boattail-speedster.glb?ref=github-free-3d-models) |

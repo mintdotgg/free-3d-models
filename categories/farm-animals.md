@@ -2,6 +2,8 @@
 
 122 free CC0 farm animals 3D models in GLB format. Browse them with 3D previews at [mint.gg](https://mint.gg/free-3d-models/category/farm-animals).
 
+Want them all at once? The [animals pack](https://mint.gg/bundles?ref=github-free-3d-models#pack-animals) holds 1,168 animals, from pets to dinosaurs as ZIP files, with a catalog and a script for Blender's asset browser: $19 once, no account. Each model stays free on its own.
+
 | Preview | Model | Triangles | Size | Download |
 | --- | --- | ---: | ---: | --- |
 | <a href="https://mint.gg/free-3d-models/alpaca"><img src="https://mint.gg/free-3d-models/alpaca.webp" width="120" alt="Alpaca 3D model"></a> | [Alpaca](https://mint.gg/free-3d-models/alpaca) | 19,824 | 1.5 MB | [GLB](https://mint.gg/free-3d-models/download/alpaca.glb?ref=github-free-3d-models) |

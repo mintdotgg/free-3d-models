@@ -2,6 +2,8 @@
 
 111 free CC0 street and city props 3D models in GLB format. Browse them with 3D previews at [mint.gg](https://mint.gg/free-3d-models/category/street-props).
 
+Want them all at once? The [architecture pack](https://mint.gg/bundles?ref=github-free-3d-models#pack-architecture) holds 1,727 buildings, street props, trees, plants and rocks as ZIP files, with a catalog and a script for Blender's asset browser: $19 once, no account. Each model stays free on its own.
+
 | Preview | Model | Triangles | Size | Download |
 | --- | --- | ---: | ---: | --- |
 | <a href="https://mint.gg/free-3d-models/anime-city-street"><img src="https://mint.gg/free-3d-models/anime-city-street.webp" width="120" alt="Anime City Street 3D model"></a> | [Anime City Street](https://mint.gg/free-3d-models/anime-city-street) | 19,688 | 2.3 MB | [GLB](https://mint.gg/free-3d-models/download/anime-city-street.glb?ref=github-free-3d-models) |

@@ -2,6 +2,8 @@
 
 143 free CC0 garden and outdoor 3D models in GLB format. Browse them with 3D previews at [mint.gg](https://mint.gg/free-3d-models/category/garden-outdoor).
 
+Want them all at once? The [architecture pack](https://mint.gg/bundles?ref=github-free-3d-models#pack-architecture) holds 1,727 buildings, street props, trees, plants and rocks as ZIP files, with a catalog and a script for Blender's asset browser: $19 once, no account. Each model stays free on its own.
+
 | Preview | Model | Triangles | Size | Download |
 | --- | --- | ---: | ---: | --- |
 | <a href="https://mint.gg/free-3d-models/backyard-flower-garden"><img src="https://mint.gg/free-3d-models/backyard-flower-garden.webp" width="120" alt="Backyard Flower Garden 3D model"></a> | [Backyard Flower Garden](https://mint.gg/free-3d-models/backyard-flower-garden) | 18,772 | 2.5 MB | [GLB](https://mint.gg/free-3d-models/download/backyard-flower-garden.glb?ref=github-free-3d-models) |

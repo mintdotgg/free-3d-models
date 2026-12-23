@@ -2,6 +2,10 @@
 
 1550 free CC0 generic characters, robots and creatures 3D models in GLB format. Browse them with 3D previews at [mint.gg](https://mint.gg/free-3d-models/category/characters).
 
+Want them all at once? The [characters pack](https://mint.gg/bundles?ref=github-free-3d-models#pack-characters) holds 1,807 characters, clothes and accessories as ZIP files, with a catalog and a script for Blender's asset browser: $19 once, no account. Each model stays free on its own.
+
+Five characters come with a skeleton and 20 motions: [free animated characters](https://github.com/mintdotgg/free-animated-3d-characters).
+
 [Compare eight human models side by side](../guides/characters/) with measured dimensions, rig checks and a Blender script for setting height.
 
 | Preview | Model | Triangles | Size | Download |

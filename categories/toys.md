@@ -2,6 +2,8 @@
 
 118 free CC0 toys and games 3D models in GLB format. Browse them with 3D previews at [mint.gg](https://mint.gg/free-3d-models/category/toys).
 
+Want them all at once? The [game props pack](https://mint.gg/bundles?ref=github-free-3d-models#pack-game-props) holds 952 props: medieval, sci-fi, space, sports, toys, instruments and tools as ZIP files, with a catalog and a script for Blender's asset browser: $19 once, no account. Each model stays free on its own.
+
 | Preview | Model | Triangles | Size | Download |
 | --- | --- | ---: | ---: | --- |
 | <a href="https://mint.gg/free-3d-models/air-hockey-table"><img src="https://mint.gg/free-3d-models/air-hockey-table.webp" width="120" alt="Air Hockey Table 3D model"></a> | [Air Hockey Table](https://mint.gg/free-3d-models/air-hockey-table) | 19,490 | 1.6 MB | [GLB](https://mint.gg/free-3d-models/download/air-hockey-table.glb?ref=github-free-3d-models) |

@@ -23,6 +23,10 @@
 
 Mint and Sloyd counts verified December 20, 2026. Competitor rows summarize public license, account, and format policies qualitatively with no third-party totals estimated — check the license on each model page before commercial use. Mint's catalog entries are static meshes (no skeletal rig). Free [CC0 3D models](https://mint.gg/free-cc0-3d-models) and browser tools require no sign-up; custom AI 3D generation requires a Mint account and paid Credits. Comparing platforms for hosting or downloads? See [Sketchfab alternatives](https://mint.gg/sketchfab-alternatives) and [Thingiverse alternative](https://mint.gg/thingiverse-alternative).
 
+## The whole library in one go
+
+Every model is free one by one. If you want them all at once, [the library as ZIP files](https://mint.gg/bundles?ref=github-free-3d-models) has 8,568 GLB models sorted into 38 categories, a catalog as CSV and JSON, and a script that puts them into Blender's asset browser: $49 once, no account, refund within 14 days. Packs on one subject, such as vehicles, characters or buildings, cost $19.
+
 ## Free low-poly city scene for Blender and games
 
 [Download the CC0 street scene and see its nine source models](scenes/city/). The single GLB includes two buildings, a bus, a taxi, a motorcycle and street furniture. Move each object independently.

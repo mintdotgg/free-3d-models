@@ -2,6 +2,8 @@
 
 239 free CC0 plants and flowers 3D models in GLB format. Browse them with 3D previews at [mint.gg](https://mint.gg/free-3d-models/category/plants).
 
+Want them all at once? The [architecture pack](https://mint.gg/bundles?ref=github-free-3d-models#pack-architecture) holds 1,727 buildings, street props, trees, plants and rocks as ZIP files, with a catalog and a script for Blender's asset browser: $19 once, no account. Each model stays free on its own.
+
 | Preview | Model | Triangles | Size | Download |
 | --- | --- | ---: | ---: | --- |
 | <a href="https://mint.gg/free-3d-models/agave-plant"><img src="https://mint.gg/free-3d-models/agave-plant.webp" width="120" alt="Agave Plant 3D model"></a> | [Agave Plant](https://mint.gg/free-3d-models/agave-plant) | 19,778 | 1.8 MB | [GLB](https://mint.gg/free-3d-models/download/agave-plant.glb?ref=github-free-3d-models) |

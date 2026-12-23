@@ -2,6 +2,8 @@
 
 96 free CC0 trains and public transport 3D models in GLB format. Browse them with 3D previews at [mint.gg](https://mint.gg/free-3d-models/category/trains-transit).
 
+Want them all at once? The [vehicles pack](https://mint.gg/bundles?ref=github-free-3d-models#pack-vehicles) holds 1,127 cars, aircraft, boats, trains and construction machines as ZIP files, with a catalog and a script for Blender's asset browser: $19 once, no account. Each model stays free on its own.
+
 | Preview | Model | Triangles | Size | Download |
 | --- | --- | ---: | ---: | --- |
 | <a href="https://mint.gg/free-3d-models/articulated-city-bus"><img src="https://mint.gg/free-3d-models/articulated-city-bus.webp" width="120" alt="Articulated City Bus 3D model"></a> | [Articulated City Bus](https://mint.gg/free-3d-models/articulated-city-bus) | 19,624 | 1.7 MB | [GLB](https://mint.gg/free-3d-models/download/articulated-city-bus.glb?ref=github-free-3d-models) |
