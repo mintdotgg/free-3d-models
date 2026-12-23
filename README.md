@@ -2,6 +2,12 @@
 
 8,529 [free 3D models](https://mint.gg/free-3d-models) (9,251 total on mint.gg including 722 external CC0 GLB imports) in 38 categories for games, AR, web and 3D printing. Every model is released under CC0 1.0 (public domain) with a preview image and instant direct **GLB** download (plus **FBX, OBJ+MTL, STL, and USDZ** on eligible Mint originals) on mint.gg — no account needed (this GitHub `catalog.json` snapshot links the primary GLB file). Mint's own models in this catalog are AI-generated: each was made with Mint's AI 3D Modeler and exported as GLB (the three Kenney vehicles featured below are not). Browse [free GLB models](https://mint.gg/free-glb-models), [free CC0 3D models](https://mint.gg/free-cc0-3d-models), or the full library with 3D previews at [mint.gg/free-3d-models](https://mint.gg/free-3d-models?ref=github-free-3d-models).
 
+## Free animated characters
+
+[![A samurai walks, a girl dances, a robot runs, an android dances the Charleston and a soldier does jumping jacks](https://raw.githubusercontent.com/mintdotgg/free-animated-3d-characters/main/characters.webp)](https://mintdotgg.github.io/free-animated-3d-characters/)
+
+[Five CC0 characters with a skeleton and 20 motions each](https://github.com/mintdotgg/free-animated-3d-characters), as GLB, with a small third-person controller for three.js. [Play them in your browser](https://mintdotgg.github.io/free-animated-3d-characters/).
+
 ## 2026 Free 3D Model Libraries Compared
 
 | Library | Catalog & focus | License | Account for downloads | Primary formats |
