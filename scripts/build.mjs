@@ -191,6 +191,12 @@ function buildReadme() {
     "",
     "[Five CC0 characters with a skeleton and 20 motions each](https://github.com/mintdotgg/free-animated-3d-characters), as GLB, with a small third-person controller for three.js. [Play them in your browser](https://mintdotgg.github.io/free-animated-3d-characters/).",
     "",
+    "## Free objects with working joints",
+    "",
+    "[![A robot arm pushes a grounded plug into a wall outlet and lets go](https://raw.githubusercontent.com/mintdotgg/mint-simulator-objects/main/examples/franka_plug.webp)](https://github.com/mintdotgg/mint-simulator-objects)",
+    "",
+    "[33 CC0 objects whose doors, drawers, levers and screws really move](https://github.com/mintdotgg/mint-simulator-objects), among them a fridge, a microwave, a tool cabinet and a door with a working latch. Made for robots in Isaac Sim and MuJoCo (OpenUSD, MJCF and URDF), and as GLB with one node per moving part for games and the web. [Open and close them in your browser](https://mint.gg/made-to-order).",
+    "",
     "## 2026 Free 3D Model Libraries Compared",
     "",
     "| Library | Catalog & focus | License | Account for downloads | Primary formats |",
@@ -259,6 +265,10 @@ function buildReadme() {
     "The catalog downloads and model picker are free. To generate a new model, [add Mint to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Mint&connectorUrl=https%3A%2F%2Fmcp.mint.gg%2Fmcp) and [open this example](https://claude.ai/new?q=Use%20Mint%20to%20check%20my%20Credits.%20I%20want%20a%20low-poly%20red%20desk%20lamp%20as%20a%20GLB.%20Tell%20me%20the%20cost%20and%20wait%20for%20my%20approval%20before%20generating.). Review and send the prompt, then connect your Mint account when asked. Generation uses Mint Credits.",
     "",
     "> Use Mint to check my Credits. I want a low-poly red desk lamp as a GLB. Tell me the cost and wait for my approval before generating.",
+    "",
+    "**Or have it made.** Send Mint a photo or a short brief and get the finished model as GLB, FBX, OBJ, USDZ or a Blender file: $990 a month for unlimited requests, one at a time. Cancel any time, and get a full refund if you reject the first delivery. [See seven finished models](https://mint.gg/made-to-order#studio).",
+    "",
+    "[![Left: one photo of a blue moka pot. Right: the 3D model Mint made from it](https://mint.gg/made-to-order/moka_pot-photo.webp)](https://mint.gg/made-to-order#studio)",
     "",
   );
   L.push(
