@@ -4,6 +4,8 @@
 
 Want them all at once? The [architecture pack](https://mint.gg/bundles?ref=github-free-3d-models#pack-architecture) holds 1,727 buildings, street props, trees, plants and rocks as ZIP files, with a catalog and a script for Blender's asset browser: $19 once, no account. Each model stays free on its own.
 
+Not in the list? [Mint builds one object for $79](https://mint.gg/3d-modeling-service?ref=github-free-3d-models#request) from your photos or a drawing, and you see it before you pay.
+
 | Preview | Model | Triangles | Size | Download |
 | --- | --- | ---: | ---: | --- |
 | <a href="https://mint.gg/free-3d-models/1-kanal-house"><img src="https://mint.gg/free-3d-models/1-kanal-house.webp" width="120" alt="1 Kanal House 3D model"></a> | [1 Kanal House](https://mint.gg/free-3d-models/1-kanal-house) | 19,370 | 2.9 MB | [GLB](https://mint.gg/free-3d-models/download/1-kanal-house.glb?ref=github-free-3d-models) |

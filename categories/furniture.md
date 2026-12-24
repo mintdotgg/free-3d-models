@@ -4,6 +4,8 @@
 
 Want them all at once? The [interiors pack](https://mint.gg/bundles?ref=github-free-3d-models#pack-interiors) holds 906 models of furniture, kitchens, offices, electronics and food as ZIP files, with a catalog and a script for Blender's asset browser: $19 once, no account. Each model stays free on its own.
 
+Not in the list? [Mint builds one object for $79](https://mint.gg/3d-modeling-service?ref=github-free-3d-models#request) from your photos or a drawing, and you see it before you pay.
+
 | Preview | Model | Triangles | Size | Download |
 | --- | --- | ---: | ---: | --- |
 | <a href="https://mint.gg/free-3d-models/bar-height-pub-table"><img src="https://mint.gg/free-3d-models/bar-height-pub-table.webp" width="120" alt="Bar Height Pub Table 3D model"></a> | [Bar Height Pub Table](https://mint.gg/free-3d-models/bar-height-pub-table) | 19,374 | 992 KB | [GLB](https://mint.gg/free-3d-models/download/bar-height-pub-table.glb?ref=github-free-3d-models) |

@@ -4,6 +4,8 @@
 
 Want them all at once? The [game props pack](https://mint.gg/bundles?ref=github-free-3d-models#pack-game-props) holds 952 props: medieval, sci-fi, space, sports, toys, instruments and tools as ZIP files, with a catalog and a script for Blender's asset browser: $19 once, no account. Each model stays free on its own.
 
+Not in the list? [Mint builds one object for $79](https://mint.gg/3d-modeling-service?ref=github-free-3d-models#request) from your photos or a drawing, and you see it before you pay.
+
 | Preview | Model | Triangles | Size | Download |
 | --- | --- | ---: | ---: | --- |
 | <a href="https://mint.gg/free-3d-models/a-frame-canvas-tent"><img src="https://mint.gg/free-3d-models/a-frame-canvas-tent.webp" width="120" alt="A-Frame Canvas Tent 3D model"></a> | [A-Frame Canvas Tent](https://mint.gg/free-3d-models/a-frame-canvas-tent) | 19,648 | 1.4 MB | [GLB](https://mint.gg/free-3d-models/download/a-frame-canvas-tent.glb?ref=github-free-3d-models) |

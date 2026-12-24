@@ -4,6 +4,8 @@
 
 Want them all at once? The [architecture pack](https://mint.gg/bundles?ref=github-free-3d-models#pack-architecture) holds 1,727 buildings, street props, trees, plants and rocks as ZIP files, with a catalog and a script for Blender's asset browser: $19 once, no account. Each model stays free on its own.
 
+Not in the list? [Mint builds one object for $79](https://mint.gg/3d-modeling-service?ref=github-free-3d-models#request) from your photos or a drawing, and you see it before you pay.
+
 | Preview | Model | Triangles | Size | Download |
 | --- | --- | ---: | ---: | --- |
 | <a href="https://mint.gg/free-3d-models/backyard-flower-garden"><img src="https://mint.gg/free-3d-models/backyard-flower-garden.webp" width="120" alt="Backyard Flower Garden 3D model"></a> | [Backyard Flower Garden](https://mint.gg/free-3d-models/backyard-flower-garden) | 18,772 | 2.5 MB | [GLB](https://mint.gg/free-3d-models/download/backyard-flower-garden.glb?ref=github-free-3d-models) |

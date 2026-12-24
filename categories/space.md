@@ -4,6 +4,8 @@
 
 Want them all at once? The [game props pack](https://mint.gg/bundles?ref=github-free-3d-models#pack-game-props) holds 952 props: medieval, sci-fi, space, sports, toys, instruments and tools as ZIP files, with a catalog and a script for Blender's asset browser: $19 once, no account. Each model stays free on its own.
 
+Not in the list? [Mint builds one object for $79](https://mint.gg/3d-modeling-service?ref=github-free-3d-models#request) from your photos or a drawing, and you see it before you pay.
+
 | Preview | Model | Triangles | Size | Download |
 | --- | --- | ---: | ---: | --- |
 | <a href="https://mint.gg/free-3d-models/alien-creature-figure"><img src="https://mint.gg/free-3d-models/alien-creature-figure.webp" width="120" alt="Alien Creature Figure 3D model"></a> | [Alien Creature Figure](https://mint.gg/free-3d-models/alien-creature-figure) | 18,700 | 1.2 MB | [GLB](https://mint.gg/free-3d-models/download/alien-creature-figure.glb?ref=github-free-3d-models) |

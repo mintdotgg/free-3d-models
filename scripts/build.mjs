@@ -13,7 +13,7 @@
 import { readFileSync, writeFileSync, mkdirSync, rmSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
-import { LIBRARY_DOWNLOAD, packLine } from "./packs.mjs";
+import { LIBRARY_DOWNLOAD, madeForYouLine, packLine } from "./packs.mjs";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const args = process.argv.slice(2);
@@ -266,7 +266,7 @@ function buildReadme() {
     "",
     "> Use Mint to check my Credits. I want a low-poly red desk lamp as a GLB. Tell me the cost and wait for my approval before generating.",
     "",
-    "**Or have it made.** Send Mint a photo or a short brief and get the finished model as GLB, FBX, OBJ, USDZ or a Blender file: $990 a month for unlimited requests, one at a time. Cancel any time, and get a full refund if you reject the first delivery. [See seven finished models](https://mint.gg/made-to-order#studio).",
+    "**Or have it made.** Send Mint photos, a drawing or a short brief and get the finished model as GLB, FBX, OBJ, USDZ or a Blender file. [One object costs $79](https://mint.gg/3d-modeling-service?ref=github-free-3d-models#request): Mint shows you pictures and a short film first, and if you don’t want it, you owe nothing. For regular work it is $990 a month for unlimited requests, one at a time: cancel any time, and get a full refund if you reject the first delivery. For things with a hard surface, such as products, props, furniture, machines and buildings, not for people or animals. [See seven finished models](https://mint.gg/made-to-order#studio).",
     "",
     "[![Left: one photo of a blue moka pot. Right: the 3D model Mint made from it](https://mint.gg/made-to-order/moka_pot-photo.webp)](https://mint.gg/made-to-order#studio)",
     "",
@@ -374,6 +374,7 @@ function buildCategory(c) {
     "",
   );
   if (packLine(c.slug)) L.push(packLine(c.slug), "");
+  if (madeForYouLine(c.slug)) L.push(madeForYouLine(c.slug), "");
   if (c.slug === "characters") L.push("Five characters come with a skeleton and 20 motions: [free animated characters](https://github.com/mintdotgg/free-animated-3d-characters).", "");
   if (c.slug === "characters") L.push("[Compare eight human models side by side](../guides/characters/) with measured dimensions, rig checks and a Blender script for setting height.", "");
   L.push("| Preview | Model | Triangles | Size | Download |", "| --- | --- | ---: | ---: | --- |");
