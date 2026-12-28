@@ -32,3 +32,11 @@ blender --background --factory-startup --python-exit-code 1 --python ground.py -
 Use the actual downloaded filename as the first argument. The second must be a new filename. The last is the total height in meters. The script uses an empty background scene, exports a copy, then reopens it to check the floor and height within 0.1 mm. Tested in Blender 5.1.1 with the eight files above.
 
 The measurements use the original GLB position bounds and triangle indices. Depth includes clothing, accessories and the full pose. The rest of the [character catalog](../../categories/characters.md) has separate specifications.
+
+## Find free CC0 props from your assistant
+
+Need static CC0 props or furniture to stage beside a character in Blender? [Connect Mint’s free library](https://mcp.mint.gg/?utm_source=github.com&utm_medium=referral&utm_campaign=free_3d_models_chars_guide#free-library) in Claude, Cursor, VS Code, or Codex with no Mint account or Credits.
+
+> Find three free CC0 wooden chairs in Mint's free library. Show a preview and GLB download link for the one with the fewest triangles. Use existing models only.
+
+For direct MCP setup, use Streamable HTTP (`POST`) at `https://mcp.mint.gg/mcp/library` (covers a subset of the web catalog). Call `search_free_3d_models` with `{"query":"wooden chair","limit":3}`, then pass a returned `slug` to `show_free_3d_model` (`related` results are alternatives). Custom AI generation through `https://mcp.mint.gg/mcp` requires a Mint account and paid Credits.
