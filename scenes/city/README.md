@@ -33,3 +33,11 @@ blender --background --factory-startup --python-exit-code 1 --python scenes/city
 ```
 
 Use a separate background process as shown. The script resets the scene, overwrites the GLB and PNG next to the script, and reimports the GLB to check object count, vehicle lengths and road contact before rendering.
+
+## Find more CC0 street props from your assistant
+
+Need another static CC0 prop to add to this street scene? [Connect Mint’s free library](https://mcp.mint.gg/?utm_source=github.com&utm_medium=referral&utm_campaign=free_3d_models_city#free-library) in Claude, Cursor, VS Code, or Codex with no Mint account or Credits.
+
+> Find up to three free CC0 street lamps in Mint's free library. Show a preview and GLB download link for each. If you only find a related model, label it as an alternative. Use existing models only.
+
+For direct MCP setup, use Streamable HTTP (`POST`) at `https://mcp.mint.gg/mcp/library` (covers a subset of the web catalog). Call `search_free_3d_models` with `{"query":"street lamp","limit":3}`, then pass a returned `slug` to `show_free_3d_model`. Custom AI generation through `https://mcp.mint.gg/mcp` requires a Mint account and paid Credits.
