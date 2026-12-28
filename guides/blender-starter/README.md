@@ -55,6 +55,16 @@ blender --background --factory-startup --python-exit-code 1 \
   --python import_and_check_glb.py -- ./models
 ```
 
+### Find another GLB to inspect
+
+[Connect Mint’s free library to your assistant](https://mcp.mint.gg/?utm_source=github.com&utm_medium=referral&utm_campaign=blender_glb#free-library) and try this request in Claude or Cursor.
+
+> Find a free CC0 chair for my Blender scene. Show me a preview and a GLB download link. If you only find a related model, tell me how it differs. Use existing models only.
+
+Download the GLB into `./models` and rerun the inspector above to check its dimensions and triangle count.
+
+The free library covers a subset of the catalog and requires no Mint account or Credits. For manual MCP setup, use Streamable HTTP at `https://mcp.mint.gg/mcp/library`. The tool `search_free_3d_models` returns model slugs for `show_free_3d_model`.
+
 ## Mint Resources for Blender Workflows
 
 - **[Free 3D Models for Blender](https://mint.gg/free-3d-models/for/blender)** — browse 9,251 public-domain CC0 assets (8,529 Mint originals + 722 external CC0 GLB imports; `GLB` on every model page; direct `FBX`, `OBJ+MTL`, `STL`, and `USDZ` on eligible Mint originals; free, no account)
