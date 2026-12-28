@@ -80,6 +80,19 @@ For recurring searches, the model picker can compare download sizes and triangle
 - **Perplexity Computer or Gemini Apps.** Download [SKILL.md](https://github.com/mintdotgg/free-3d-models/releases/download/model-picker-v1/SKILL.md) and upload it as a skill. [Perplexity instructions](https://www.perplexity.ai/hub/academy/how-to-use-computer-skills) · [Gemini instructions](https://support.google.com/gemini/answer/17094296)
 - **Claude.** In Customize → Skills, choose Create skill → Upload a skill and select the [model picker ZIP](https://github.com/mintdotgg/free-3d-models/releases/download/model-picker-v1/mint-model-picker.zip). [Claude instructions](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
 
+### Find a model from your editor (free MCP, no account)
+
+[Connect Mint’s free library to Claude, Cursor, VS Code, or Codex](https://mcp.mint.gg/?utm_source=github&utm_medium=readme&utm_campaign=free_3d_models#free-library) — no Mint account, sign-in, or Credits required:
+
+```sh
+claude mcp add --transport http mint-library https://mcp.mint.gg/mcp/library   # Claude Code
+codex mcp add mint-library --url https://mcp.mint.gg/mcp/library               # Codex
+```
+
+> Find three pine trees in Mint’s free library. Show me the one with the fewest triangles, tell me who made it and give me its GLB link.
+
+For any MCP client, connect to `https://mcp.mint.gg/mcp/library` over Streamable HTTP and call `search_free_3d_models` (for example `{"query":"pine tree","limit":3}`), then pass a returned `slug` to `show_free_3d_model` for the 3D preview and direct `glbUrl`. On Mint’s full server (`https://mcp.mint.gg/mcp`), `search_free_3d_models`, `show_free_3d_model`, and `make_simple_3d_model` (for clean printable boxes, gears, hooks, keychains, and more in GLB/STL/3MF) also work at 0 Credits without signing in.
+
 ### Make a model you can’t find
 
 The catalog downloads and model picker are free. To generate a new model, [add Mint to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Mint&connectorUrl=https%3A%2F%2Fmcp.mint.gg%2Fmcp) and [open this example](https://claude.ai/new?q=Use%20Mint%20to%20check%20my%20Credits.%20I%20want%20a%20low-poly%20red%20desk%20lamp%20as%20a%20GLB.%20Tell%20me%20the%20cost%20and%20wait%20for%20my%20approval%20before%20generating.). Review and send the prompt, then connect your Mint account when asked. Generation uses Mint Credits.

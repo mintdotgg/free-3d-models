@@ -8,6 +8,8 @@ Five characters come with a skeleton and 20 motions: [free animated characters](
 
 [Compare eight human models side by side](../guides/characters/) with measured dimensions, rig checks and a Blender script for setting height.
 
+**Preview a character in your assistant (0 Credits).** [Connect Mint MCP](https://mcp.mint.gg/?utm_source=github&utm_medium=catalog&utm_campaign=characters_preview) and ask “Show me the [A-Pose Male Character](https://mint.gg/free-3d-models/a-pose-male-character) and give me its GLB link. Use the existing CC0 model without spending Credits.” Agents can call `show_free_3d_model` with `{"slug":"a-pose-male-character"}` on `https://mcp.mint.gg/mcp` over Streamable HTTP (or use any slug from the model URLs below).
+
 | Preview | Model | Triangles | Size | Download |
 | --- | --- | ---: | ---: | --- |
 | <a href="https://mint.gg/free-3d-models/a-pose-male-character"><img src="https://mint.gg/free-3d-models/a-pose-male-character.webp" width="120" alt="A-Pose Male Character 3D model"></a> | [A-Pose Male Character](https://mint.gg/free-3d-models/a-pose-male-character) | 19,554 | 1.4 MB | [GLB](https://mint.gg/free-3d-models/download/a-pose-male-character.glb?ref=github-free-3d-models) |
