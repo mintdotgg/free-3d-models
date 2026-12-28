@@ -14,6 +14,8 @@
 
 [33 CC0 objects for robots, 29 of them with doors, drawers, levers or screws that really move](https://github.com/mintdotgg/mint-simulator-objects), among them a fridge, a microwave, a tool cabinet and a door with a working latch. Made for robots in Isaac Sim and MuJoCo (OpenUSD, MJCF and URDF), and as GLB with one node per moving part for games and the web. [Pull the doors and drawers in your browser](https://mintdotgg.github.io/mint-simulator-objects/), in real MuJoCo physics.
 
+Need models of your own equipment for Isaac Sim or MuJoCo? [Mint builds five simulator objects for $750](https://mint.gg/made-to-order?utm_source=github&utm_medium=referral&utm_campaign=simready_pilot&utm_content=library_joints#plans) as a one-time pilot.
+
 ## 2026 Free 3D Model Libraries Compared
 
 | Library | Catalog & focus | License | Account for downloads | Primary formats |
