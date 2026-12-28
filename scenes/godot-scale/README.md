@@ -23,3 +23,11 @@ For a different height, scale the **Human175** root uniformly by your target hei
 The [Mint low-poly human character](https://mint.gg/free-3d-models/low-poly-human-character) is an AI-generated [CC0 model](../../LICENSE) with one mesh, 18,976 triangles, one material and three embedded textures. The original GLB is 1,287,312 bytes and about 1.898 units tall. The wrapper scene sets the height and ground offset without editing the GLB. It has no skeleton, animations, collisions or movement scripts.
 
 Tested with Godot 4.4.1. The ZIP contains the GLB, [reference scene](reference.tscn), [studio scene](studio.tscn), [project settings](project.godot) and CC0 license. It runs offline without add-ons.
+
+## Find free CC0 props to check against this scale
+
+Need another CC0 GLB prop to drag into `studio.tscn` beside the 1.75 m figure? [Connect Mint’s free library](https://mcp.mint.gg/?utm_source=github.com&utm_medium=referral&utm_campaign=free_3d_models_godot#free-library) in Claude, Cursor, VS Code, or Codex with no Mint account or Credits.
+
+> Find three free CC0 wooden chairs in Mint's free library. Show a preview and GLB download link for the one with the fewest triangles so I can check its scale in Godot. Use existing models only.
+
+For direct MCP setup, use Streamable HTTP (`POST`) at `https://mcp.mint.gg/mcp/library` (covers a subset of the web catalog). Call `search_free_3d_models` with `{"query":"wooden chair","limit":3}`, then pass a returned `slug` to `show_free_3d_model` (`related` results are alternatives). Custom AI generation through `https://mcp.mint.gg/mcp` requires a Mint account and paid Credits.
