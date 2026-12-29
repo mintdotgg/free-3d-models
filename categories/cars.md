@@ -4,6 +4,10 @@
 
 Want them all at once? The [vehicles pack](https://mint.gg/bundles?ref=github-free-3d-models#pack-vehicles) holds 1,127 cars, aircraft, boats, trains and construction machines as ZIP files, with a catalog and a script for Blender's asset browser: $19 once, no account. Each model stays free on its own.
 
+**Compare race cars on a triangle budget.** [Connect Mint MCP](https://mcp.mint.gg/?utm_source=github&utm_medium=catalog&utm_campaign=cars_preview#install) and ask “Find three CC0 race cars with at most 20,000 triangles each. Compare the GLB file sizes, preview the smallest file and give me its download link.”
+
+On `https://mcp.mint.gg/mcp`, call `search_free_3d_models` with `{"query":"race car","max_triangles":20000,"limit":3}`. Compare `glbBytes` among the matches and pass the chosen `slug` to `show_free_3d_model`. Both tools work without a Mint account or Credits.
+
 | Preview | Model | Triangles | Size | Download |
 | --- | --- | ---: | ---: | --- |
 | <a href="https://mint.gg/free-3d-models/1920s-boattail-speedster"><img src="https://mint.gg/free-3d-models/1920s-boattail-speedster.webp" width="120" alt="1920s Boattail Speedster 3D model"></a> | [1920s Boattail Speedster](https://mint.gg/free-3d-models/1920s-boattail-speedster) | 19,268 | 2.4 MB | [GLB](https://mint.gg/free-3d-models/download/1920s-boattail-speedster.glb?ref=github-free-3d-models) |

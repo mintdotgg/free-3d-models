@@ -6,6 +6,10 @@ Want them all at once? The [architecture pack](https://mint.gg/bundles?ref=githu
 
 Not in the list? [Mint builds one object for $79](https://mint.gg/3d-modeling-service?ref=github-free-3d-models#request) from your photos or a drawing, and you see it before you pay.
 
+**Compare houses on a triangle budget.** [Connect Mint MCP](https://mcp.mint.gg/?utm_source=github&utm_medium=catalog&utm_campaign=buildings_preview#install) and ask “Find three CC0 houses with at most 20,000 triangles each. Compare the GLB file sizes, preview the smallest file and give me its download link.”
+
+On `https://mcp.mint.gg/mcp`, call `search_free_3d_models` with `{"query":"house","max_triangles":20000,"limit":3}`. Compare `glbBytes` among the matches and pass the chosen `slug` to `show_free_3d_model`. Both tools work without a Mint account or Credits.
+
 | Preview | Model | Triangles | Size | Download |
 | --- | --- | ---: | ---: | --- |
 | <a href="https://mint.gg/free-3d-models/1-kanal-house"><img src="https://mint.gg/free-3d-models/1-kanal-house.webp" width="120" alt="1 Kanal House 3D model"></a> | [1 Kanal House](https://mint.gg/free-3d-models/1-kanal-house) | 19,370 | 2.9 MB | [GLB](https://mint.gg/free-3d-models/download/1-kanal-house.glb?ref=github-free-3d-models) |

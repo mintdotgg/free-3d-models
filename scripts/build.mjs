@@ -390,6 +390,16 @@ function buildCategory(c) {
   );
   if (packLine(c.slug)) L.push(packLine(c.slug), "");
   if (madeForYouLine(c.slug)) L.push(madeForYouLine(c.slug), "");
+  if (c.slug === "cars" || c.slug === "buildings") {
+    const [query, subject] = c.slug === "cars" ? ["race car", "race cars"] : ["house", "houses"];
+    const args = JSON.stringify({ query, max_triangles: 20000, limit: 3 });
+    L.push(
+      `**Compare ${subject} on a triangle budget.** [Connect Mint MCP](https://mcp.mint.gg/?utm_source=github&utm_medium=catalog&utm_campaign=${c.slug}_preview#install) and ask “Find three CC0 ${subject} with at most 20,000 triangles each. Compare the GLB file sizes, preview the smallest file and give me its download link.”`,
+      "",
+      `On \`https://mcp.mint.gg/mcp\`, call \`search_free_3d_models\` with \`${args}\`. Compare \`glbBytes\` among the matches and pass the chosen \`slug\` to \`show_free_3d_model\`. Both tools work without a Mint account or Credits.`,
+      "",
+    );
+  }
   if (c.slug === "characters") L.push("Five characters come with a skeleton and 20 motions: [free animated characters](https://github.com/mintdotgg/free-animated-3d-characters).", "");
   if (c.slug === "characters") L.push("[Compare eight human models side by side](../guides/characters/) with measured dimensions, rig checks and a Blender script for setting height.", "");
   if (c.slug === "characters") L.push("**Preview a character in your assistant (0 Credits).** [Connect Mint MCP](https://mcp.mint.gg/?utm_source=github&utm_medium=catalog&utm_campaign=characters_preview) and ask \u201cShow me the [A-Pose Male Character](https://mint.gg/free-3d-models/a-pose-male-character) and give me its GLB link. Use the existing CC0 model without spending Credits.\u201d Agents can call `show_free_3d_model` with `{\"slug\":\"a-pose-male-character\"}` on `https://mcp.mint.gg/mcp` over Streamable HTTP (or use any slug from the model URLs below).", "");
