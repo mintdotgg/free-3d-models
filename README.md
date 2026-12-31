@@ -1,6 +1,10 @@
 # Free CC0 3D Models (GLB, FBX, OBJ, STL & USDZ)
 
-8,529 [free 3D models](https://mint.gg/free-3d-models) (9,659 total on mint.gg: 8,938 Mint originals + 721 external CC0 GLB imports) in 38 categories for games, AR, web and 3D printing. Every model is released under CC0 1.0 (public domain) with a preview image and instant direct **GLB** download (plus **FBX, OBJ+MTL, STL, and USDZ** on eligible Mint originals) on mint.gg — no account needed (this GitHub `catalog.json` snapshot links the primary GLB file). Mint's own models in this catalog are AI-generated: each was made with Mint's AI 3D Modeler and exported as GLB (the three Kenney vehicles featured below are not). Browse [free GLB models](https://mint.gg/free-glb-models), [free CC0 3D models](https://mint.gg/free-cc0-3d-models), or the full library with 3D previews at [mint.gg/free-3d-models](https://mint.gg/free-3d-models?ref=github-free-3d-models).
+This snapshot links 8,529 free 3D models in 38 categories. Download a **GLB** from any model page without an account. All models are CC0, so you can use them in commercial projects without attribution.
+
+**Looking for a specific model?** [Connect Mint MCP](https://mcp.mint.gg/?utm_source=github&utm_medium=readme&utm_campaign=free_models_first_preview) and ask “Find a free CC0 treasure chest under 2,000 triangles. Show me a preview, the GLB link and the license.” Search and previews need no Mint account or Credits.
+
+Mint made the models in this snapshot with AI. The [live library](https://mint.gg/free-3d-models?ref=github-free-3d-models) also includes human-made models and scans, including the three Kenney vehicles below. Eligible Mint originals offer **FBX, OBJ+MTL, STL and USDZ**. Browse [free GLB models](https://mint.gg/free-glb-models) or [free CC0 models](https://mint.gg/free-cc0-3d-models).
 
 ## Free animated characters
 
@@ -18,7 +22,7 @@
 
 | Library | Catalog & focus | License | Account for downloads | Primary formats |
 | --- | --- | --- | --- | --- |
-| [Mint](https://mint.gg/free-cc0-3d-models) | 9,659 CC0 models (8,938 Mint originals + 721 external CC0 imports) & 8,542 live transparent PNG cutouts | CC0 1.0 (commercial, no attribution) | No sign-up | GLB (direct); FBX, OBJ+MTL, STL, USDZ on eligible Mint originals; local browser 3MF conversion |
+| [Mint](https://mint.gg/free-cc0-3d-models) | CC0 models by Mint, human-made models, scans and transparent PNG cutouts | CC0 1.0 (commercial, no attribution) | No sign-up | GLB (direct); FBX, OBJ+MTL, STL, USDZ on eligible Mint originals; local browser 3MF conversion |
 | [Printables](https://www.printables.com) | Community 3D-printing catalog (Prusa Research) | Per-model Creative Commons / creator-selected | No for standard free files (account for uploads, Clubs & community actions) | STL, 3MF |
 | [MakerWorld](https://makerworld.com) | Community 3D-printing & slicer-profile catalog (Bambu Lab) | Per-model Standard Digital File / Creative Commons | Required after limited guest downloads | 3MF, STL |
 | [Thingiverse](https://www.thingiverse.com) | Community 3D-printing archive (UltiMaker) | Per-model Creative Commons (check each page) | No | STL (often bundled in ZIP) |
@@ -107,7 +111,7 @@ The catalog downloads, model picker, and parametric part maker are free. [Add Mi
 
 ## Transparent 3D PNG cutouts & iframe embeds
 
-- **Transparent PNGs (1200×1200, CC0):** Browse 8,542 live transparent-background PNG cutouts (3D renders with instant search, backdrop preview, and 1-click Copy PNG) at [mint.gg/free-3d-models/png](https://mint.gg/free-3d-models/png?ref=github-free-3d-models) by [style](https://mint.gg/free-3d-models/png/style/realistic?ref=github-free-3d-models) or [collection](https://mint.gg/free-3d-models/png/collection/animals?ref=github-free-3d-models).
+- **Transparent PNGs (1200×1200, CC0):** Browse transparent-background PNG cutouts (3D renders with instant search, backdrop preview, and 1-click Copy PNG) at [mint.gg/free-3d-models/png](https://mint.gg/free-3d-models/png?ref=github-free-3d-models) by [style](https://mint.gg/free-3d-models/png/style/realistic?ref=github-free-3d-models) or [collection](https://mint.gg/free-3d-models/png/collection/animals?ref=github-free-3d-models).
 - **1-click interactive 3D iframe embeds:** Every model page includes a hosted `<iframe src="https://mint.gg/free-3d-models/embed/<slug>">` snippet for Notion, Webflow, Framer, WordPress, Wix, and docs.
 - **Free browser 3D tools:** View, convert, repair, reduce, and generate custom 3D print files (STL & 3MF) with zero sign-up at [mint.gg/tools](https://mint.gg/tools?ref=github-free-3d-models).
 
